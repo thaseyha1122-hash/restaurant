@@ -22,7 +22,7 @@
 
         .nav{
             padding: 10px 30px 10px 30px;
-            background: lightskyblue;
+            background:rgb(255,153,51);
             display: flex;
             justify-content: space-between;
             border-radius: 10px;

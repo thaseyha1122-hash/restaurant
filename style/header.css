@@ -1,0 +1,61 @@
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            margin: 15px;
+        }
+
+        /* Navbar */
+        .logo{
+            display: flex;
+        }
+
+        .name{
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .nav{
+            padding: 10px 30px 10px 30px;
+            background: lightskyblue;
+            display: flex;
+            justify-content: space-between;
+            border-radius: 10px;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .link{
+            color: white;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        a{
+            text-decoration: none;
+            color: white;
+        }
+
+        .book{
+            padding: 10px 15px;
+            border-radius: 10px;
+            background: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .search{
+            border-radius: 10px;
+            padding: 10px;
+            background: rgb(241, 251, 254);
+            color: rgb(172, 170, 170);
+            width: 200px;
+            display: flex;
+            justify-content: space-between;
+        }

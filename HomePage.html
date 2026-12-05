@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        body{
+            margin: 15px;
+           
+        }
+
+
+        /* Navbar */
+        .logo{
+            display: flex;
+        }
+
+        .name{
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .nav{
+            padding: 10px 30px 10px 30px;
+            background: lightskyblue;
+            display: flex;
+            justify-content: space-between;
+            border-radius: 10px;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .link{
+            color: white;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        
+        a{
+            text-decoration: none;
+            color: white;
+            
+        }
+
+        .book{
+            padding: 10px 15px;
+            border-radius: 10px;
+            background: white;
+            border: none;
+        }
+
+        .search{
+            border-radius: 10px;
+            padding: 10px;
+            background: rgb(241, 251, 254);
+            color: rgb(172, 170, 170);
+            width:200px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /*Banner*/
+
+        .banner{
+            padding: 30px;
+            border-radius: 20px;
+            display: flex;
+            background-image: url('./banner_dishes.jpg');
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: white;
+        }
+
+        .slogen{
+            font-size: 50px;
+        }
+        
+        .description{
+            padding-top: 30px;
+            color: rgb(203, 200, 200)
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">
+            <img src="" alt="">
+            <p class="name">Ruqua</p>
+        </div>
+
+        <div class="link">
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">About</a>
+            <div class="search">
+                <p>Search</p>
+                <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
+            </div>
+            <p>(+855)123 456 789</p>
+            <button class="book">Book room</button>
+        </div>
+    </div>
+
+    <div class="banner">
+        <div>
+            <header class="slogen">
+                Taste The Best
+                <img width="40px" src="https://png.pngtree.com/png-clipart/20250419/original/pngtree-delicious-shrimp-platter-with-chili-and-garnish-png-image_20739798.png" alt=""> 
+                From local<br> favorites
+                Where Every
+                <img width="40px" src="https://png.pngtree.com/png-clipart/20240912/original/pngtree-big-piece-of-grilled-meat-on-a-wooden-plate-and-fresh-png-image_15990758.png" alt="">
+                <br>Flavor Tells A Story
+            </header>
+            <p class="description">Fresh ingredients, authentic recipes,<br> and unforgettable moments served on every plate.</p>
+        </div>
+
+    </div>
+</body>
+</html>

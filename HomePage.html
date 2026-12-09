@@ -92,41 +92,143 @@
             color: rgb(203, 200, 200)
         }
         
+        /*Popular menu*/
+        .popular-menu{
+            margin-top: 30px;
+            background: rgba(110, 35, 35, 0.033);
+            border-radius: 20px;
+            padding: 15px;
+        }
+
+        .menu-text{
+            font-size: 30px;
+            font-weight: bold;
+            padding: 20px 30px;
+        }
+
+        .card{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin: 20px;
+        }
+
+        .box{
+            background-color: rgb(255, 255, 255);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        .box h4{
+            font-size: 20px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            margin: 0 0 6px 0;
+        }
+
+        .box img{
+            width: 100%;
+            /* height: 200px; */
+            object-fit: cover;
+            box-shadow: 0 4px 20px rgba(255, 11, 11, 0.06);
+            border-radius: 15px;
+            display: block;
+        }
+
+        .details{
+            padding: 8px 5px 5px;
+        }
+
+        .details p{
+            color: #241717;
+            font-size: 12px;
+            margin-bottom: 6px;
+        }
+
+        .details .price{
+            color: orange;
+            font-weight: bold;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-bottom: 0;
+        }
     </style>
 </head>
 <body>
-    <div class="nav">
-        <div class="logo">
-            <img src="" alt="">
-            <p class="name">Ruqua</p>
-        </div>
-
-        <div class="link">
-            <a href="HomePage.html">Home</a>
-            <a href="menu.html">Menu</a>
-            <a href="about.html">About</a>
-            <div class="search">
-                <p>Search</p>
-                <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
+    <div class="body">
+        <div class="nav">
+            <div class="logo">
+                <img src="" alt="">
+                <p class="name">Ruqua</p>
             </div>
-            <p>(+855)123 456 789</p>
-            <button class="book">Book room</button>
-        </div>
-    </div>
 
-    <div class="banner">
-        <div>
-            <header class="slogen">
-                Taste The Best
-                <img width="40px" src="https://png.pngtree.com/png-clipart/20250419/original/pngtree-delicious-shrimp-platter-with-chili-and-garnish-png-image_20739798.png" alt=""> 
-                From local<br> favorites
-                Where Every
-                <img width="40px" src="https://png.pngtree.com/png-clipart/20240912/original/pngtree-big-piece-of-grilled-meat-on-a-wooden-plate-and-fresh-png-image_15990758.png" alt="">
-                <br>Flavor Tells A Story
-            </header>
-            <p class="description">Fresh ingredients, authentic recipes,<br> and unforgettable moments served on every plate.</p>
+            <div class="link">
+                <a href="HomePage.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About</a>
+                <div class="search">
+                    <p>Search</p>
+                    <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
+                </div>
+                <p>(+855)123 456 789</p>
+                <button class="book">Book room</button>
+            </div>
         </div>
 
+        <div class="banner">
+            <div>
+                <header class="slogen">
+                    Taste The Best
+                    <img width="40px" src="https://png.pngtree.com/png-clipart/20250419/original/pngtree-delicious-shrimp-platter-with-chili-and-garnish-png-image_20739798.png" alt=""> 
+                    From local<br> favorites
+                    Where Every
+                    <img width="40px" src="https://png.pngtree.com/png-clipart/20240912/original/pngtree-big-piece-of-grilled-meat-on-a-wooden-plate-and-fresh-png-image_15990758.png" alt="">
+                    <br>Flavor Tells A Story
+                </header>
+                <p class="description">Fresh ingredients, authentic recipes,<br> and unforgettable moments served on every plate.</p>
+            </div>
+
+        </div>
+
+        <div class="popular-menu">
+            <p class="menu-text">Popular Menu</p>
+            <div class="container">
+                <div class="card">
+                    <div class="box">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrSlxokfH2rPpwRpej-BWehCQFLlILhUInzEa7CgVfFJQUd3unzHApEC8_&s=10" alt="Pizza">
+                        <div class="details">
+                            <h4>Pizza</h4>
+                            <p>Crispy golden chicken seasoned with special spices.</p>
+                            <p class="price">10.00$</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                        <div class="details">
+                            <h4>Pizza</h4>
+                            <p>Crispy golden chicken seasoned with special spices.</p>
+                            <p class="price">10.00$</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                        <div class="details">
+                            <h4>Pizza</h4>
+                            <p>Crispy golden chicken seasoned with special spices.</p>
+                            <p class="price">10.00$</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                        <div class="details">
+                            <h4>Pizza</h4>
+                            <p>Crispy golden chicken seasoned with special spices.</p>
+                            <p class="price">10.00$</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 
     <footer>
@@ -144,13 +246,14 @@
                 <a href="#">Contact</a>
             </div>
 
-             <div class="footer-contact">
+            <div class="footer-contact">
                 <h3>Contact Us</h3>
                 <p>Phone: (+855) 123 456 789</p>
                 <p>Email: info@ruqua.com</p>
                 <p>Location: Phnom Penh, Cambodia</p>
             </div>
         </div>
+
         <div class="footer-bottom">
             <p>© 2026 Ruqua Restaurant. All rights reserved.</p>
         </div>

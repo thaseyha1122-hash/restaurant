@@ -6,7 +6,7 @@
         }
 
         body{
-            margin: 15px;
+            /* margin: 15px; */
         }
 
         /* Navbar */
@@ -22,10 +22,10 @@
 
         .nav{
             padding: 10px 30px 10px 30px;
-            background:rgb(255,153,51);
+            background:#A94460;
             display: flex;
             justify-content: space-between;
-            border-radius: 10px;
+            /* border-radius: 10px; */
             align-items: center;
             margin-bottom: 20px;
         }

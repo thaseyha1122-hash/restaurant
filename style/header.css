@@ -40,6 +40,12 @@
 a{
     text-decoration: none;
     color: white;
+    font-size: medium;
+    transition: font-size 0.2s ease;
+}
+
+a:hover{
+    font-size: larger;
 }
 
 .book{

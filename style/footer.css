@@ -6,13 +6,12 @@ footer {
 }
 
 .footer-container {
-    /* display: flex;
-    justify-content: space-between; */
     gap: 40px;
     padding-bottom: 35px;
     flex-wrap: wrap;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
+    height: 200px;
 }
 
 .footer-about h2 {
@@ -42,7 +41,8 @@ footer {
 }
 
 .footer-links a:hover {
-    color: #060708;
+    font-size: larger;
+
 }
 
 .footer-contact h3 {

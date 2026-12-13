@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style/header.css">
     <link rel="stylesheet" href="style/footer.css">
 
     <style>
@@ -14,61 +15,8 @@
             font-family: Arial, Helvetica, sans-serif;
         }
         
-        body{
-            margin: 15px;
-           
-        }
-
-
-        /* Navbar */
-        .logo{
-            display: flex;
-        }
-
-        .name{
-            color: white;
-            font-weight: bold;
-            font-size: 20px;
-        }
-
-        .nav{
-            padding: 10px 30px 10px 30px;
-            background: lightskyblue;
-            display: flex;
-            justify-content: space-between;
-            border-radius: 10px;
-            align-items: center;
-            margin-bottom: 20px;
-        }
-
-        .link{
-            color: white;
-            display: flex;
-            gap: 30px;
-            align-items: center;
-        }
-        
-        a{
-            text-decoration: none;
-            color: white;
-            
-        }
-
-        .book{
-            padding: 10px 15px;
-            border-radius: 10px;
-            background: white;
-            border: none;
-        }
-
-        .search{
-            border-radius: 10px;
-            padding: 10px;
-            background: rgb(241, 251, 254);
-            color: rgb(172, 170, 170);
-            width:200px;
-            display: flex;
-            justify-content: space-between;
+        .body{
+            margin: 15px;         
         }
 
         /*Banner*/
@@ -77,9 +25,9 @@
             padding: 30px;
             border-radius: 20px;
             display: flex;
-            background-image: url('assets/banner_dishes.jpg');
+            background-image: url('./pink-banner.jpeg');
             background-repeat: no-repeat;
-            background-attachment: fixed;
+            background-attachment: scroll;
             color: white;
         }
 
@@ -95,7 +43,7 @@
         /*Popular menu*/
         .popular-menu{
             margin-top: 30px;
-            background: rgba(110, 35, 35, 0.033);
+            background: #FCE4EC;
             border-radius: 20px;
             padding: 15px;
         }
@@ -107,10 +55,13 @@
         }
 
         .card{
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
             gap: 15px;
-            margin: 20px;
+            margin: 0 20px;
+            overflow-x: scroll;
+            scrollbar-width: none;
+            display: flex; 
+            align-items: center;
+            padding: 10px;
         }
 
         .box{
@@ -118,6 +69,9 @@
             box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
             border-radius: 10px;
             padding: 10px;
+            position: relative;
+            min-width: 250px;
+            position: relative;
         }
 
         .box h4{
@@ -146,7 +100,7 @@
         }
 
         .details .price{
-            color: orange;
+            color: #A94460;
             font-weight: bold;
             font-size: 20px;
             font-family: Arial, Helvetica, sans-serif;
@@ -162,24 +116,18 @@
                 <p class="name">Ruqua</p>
             </div>
 
-        <div class="link">
-<<<<<<<<< Temporary merge branch 1
-            <a href="#">Home</a>
-            <a href="#">Menu</a>
-            <a href="#">About</a>
-=========
-            <a href="HomePage.html">Home</a>
-            <a href="menu.html">Menu</a>
-            <a href="about.html">About</a>
->>>>>>>>> Temporary merge branch 2
-            <div class="search">
-                <p>Search</p>
-                <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
+            <div class="link">
+                <a href="HomePage.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About</a>
+                <div class="search">
+                    <input id="search" type="text" placeholder="Search">
+                    <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
+                </div>
+                <p>(+855)123 456 789</p>
+                <button class="book">Book room</button>
             </div>
-            <p>(+855)123 456 789</p>
-            <button class="book">Book room</button>
         </div>
-    </div>
 
         <div class="banner">
             <div>
@@ -194,9 +142,75 @@
                 <p class="description">Fresh ingredients, authentic recipes,<br> and unforgettable moments served on every plate.</p>
             </div>
 
+        </div>
+
+        <div class="popular-menu">
+            <p class="menu-text">Popular Menu</p>
+
+            <div class="container">
+                <div class="card">
+
+                    <div class="box">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrSlxokfH2rPpwRpej-BWehCQFLlILhUInzEa7CgVfFJQUd3unzHApEC8_&s=10" alt="Pizza">
+                        <div class="details">
+                            <h4>Pizza</h4>
+                            <p>Crispy golden chicken seasoned with special spices.</p>
+                            <p class="price">10.00$</p>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                        <div class="details">
+                            <h4>Pizza</h4>
+                            <p>Crispy golden chicken seasoned with special spices.</p>
+                            <p class="price">10.00$</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                        <div class="details">
+                            <h4>Pizza</h4>
+                            <p>Crispy golden chicken seasoned with special spices.</p>
+                            <p class="price">10.00$</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                        <div class="details">
+                            <h4>Pizza</h4>
+                            <p>Crispy golden chicken seasoned with special spices.</p>
+                            <p class="price">10.00$</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                        <div class="details">
+                            <h4>Pizza</h4>
+                            <p>Crispy golden chicken seasoned with special spices.</p>
+                            <p class="price">10.00$</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                        <div class="details">
+                            <h4>Pizza</h4>
+                            <p>Crispy golden chicken seasoned with special spices.</p>
+                            <p class="price">10.00$</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                        <div class="details">
+                            <h4>Pizza</h4>
+                            <p>Crispy golden chicken seasoned with special spices.</p>
+                            <p class="price">10.00$</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
-<<<<<<<<< Temporary merge branch 1
-=========
 
     <footer>
         <div class="footer-container">
@@ -209,7 +223,7 @@
                 <h3>Quick Links</h3>
                 <a href="HomePage.html">Home</a>
                 <a href="menu.html">Menu</a>
-                <a href="about.html">About</a>
+                <a href="about.html">About Us</a>
                 <a href="#">Contact</a>
             </div>
 
@@ -225,5 +239,7 @@
             <p>© 2026 Ruqua Restaurant. All rights reserved.</p>
         </div>
     </footer>
+
+    <script src="./popularMenu.js"></script>
 </body>
 </html>

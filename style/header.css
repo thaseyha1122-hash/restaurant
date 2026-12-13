@@ -28,13 +28,21 @@
             /* border-radius: 10px; */
             align-items: center;
             margin-bottom: 20px;
+        
         }
 
         .link{
             color: white;
-            display: flex;
+            display: none;
             gap: 30px;
             align-items: center;
+            /* hide all button link by  responsive */
+            /* display: none; */
+        }
+        .hamburger{
+            display: block;
+            color: white;
+            font-size: 20px ;
         }
 
         a{
@@ -58,4 +66,12 @@
             width: 200px;
             display: flex;
             justify-content: space-between;
+        }
+        @media(min-width: 768px){
+            .link{
+                display: flex;
+            }
+            .hamburger{
+                display: none;
+            }
         }

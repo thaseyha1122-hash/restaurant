@@ -7,13 +7,13 @@ footer {
 }
 
 .footer-container {
-    /* display: flex;
-    justify-content: space-between; */
+    display: flex;
+    justify-content: space-between;
     gap: 40px;
     padding-bottom: 35px;
     flex-wrap: wrap;
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    /* display: grid;
+    grid-template-columns: repeat(5, 1fr); */
 }
 
 .footer-about h2 {

@@ -21,10 +21,8 @@
     background:#A94460;
     display: flex;
     justify-content: space-between;
-    border-radius: 10px;
     align-items: center;
     margin-bottom: 20px;
-    margin: 15px;
 }
 
 .link{

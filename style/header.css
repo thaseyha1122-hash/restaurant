@@ -39,11 +39,6 @@
             /* hide all button link by  responsive */
             /* display: none; */
         }
-        .link a:hover{
-            background-color: #FCE4EC;
-            padding: 10px;
-            border-radius: 10px;
-        }
         .hamburger{
             display: block;
             color: white;

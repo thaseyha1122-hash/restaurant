@@ -28,7 +28,9 @@
             /* border-radius: 10px; */
             align-items: center;
             margin-bottom: 20px;
-        
+            position: sticky;  /* Feeze on the top 0 when user scoll down*/
+            top: 0;
+            
         }
 
         .link{

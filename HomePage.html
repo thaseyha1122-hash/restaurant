@@ -8,27 +8,17 @@
     <link rel="stylesheet" href="style/footer.css">
 
     <style>
-        *{
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, Helvetica, sans-serif;
-        }
-        
-        .body{
-            margin: 15px;         
-        }
-
         /*Banner*/
 
         .banner{
-            padding: 30px;
+            padding: 70px 0 40px 80px;
             border-radius: 20px;
             display: flex;
-            background-image: url('./pink-banner.jpeg');
+            background-image: url('./assets/pink-banner.jpeg');
             background-repeat: no-repeat;
             background-attachment: scroll;
             color: white;
+            margin: 15px;
         }
 
         .slogen{
@@ -36,13 +26,29 @@
         }
         
         .description{
-            padding-top: 30px;
-            color: rgb(203, 200, 200)
+            padding-top: 80px;
+            color: rgb(255, 255, 255);
+        }
+
+        .explor{
+            margin-top: 30px;
+            display: flex;
+            padding: 10px 15px;
+            border-radius: 20px;
+            border: none;
+            background: #efe0e4; 
+            align-items: center;
+            /* font-weight: bold; */
+        }
+
+        .explor:hover{
+            background:#db7390;
+            color: white;
         }
         
         /*Popular menu*/
         .popular-menu{
-            margin-top: 30px;
+            margin: 60px 15px;
             background: #FCE4EC;
             border-radius: 20px;
             padding: 15px;
@@ -109,103 +115,106 @@
     </style>
 </head>
 <body>
-    <div class="body">
-        <div class="nav">
-            <div class="logo">
-                <img src="" alt="">
-                <p class="name">Ruqua</p>
-            </div>
 
-            <div class="link">
-                <a href="HomePage.html">Home</a>
-                <a href="menu.html">Menu</a>
-                <a href="about.html">About</a>
-                <div class="search">
-                    <input id="search" type="text" placeholder="Search">
-                    <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
+    <div class="nav">
+        <div class="logo">
+            <img src="" alt="">
+            <p class="name">Ruqua</p>
+        </div>
+
+        <div class="link">
+            <a href="HomePage.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <div class="search">
+                <input id="search" type="text" placeholder="Search">
+                <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
+            </div>
+            <p>(+855)123 456 789</p>
+            <button class="book">Book room</button>
+        </div>
+    </div>
+
+    <div class="banner">
+        <div>
+            <header class="slogen">
+                Taste The Best
+                <img width="40px" src="https://png.pngtree.com/png-clipart/20250419/original/pngtree-delicious-shrimp-platter-with-chili-and-garnish-png-image_20739798.png" alt=""> 
+                From local<br> favorites
+                Where Every
+                <img width="40px" src="https://png.pngtree.com/png-clipart/20240912/original/pngtree-big-piece-of-grilled-meat-on-a-wooden-plate-and-fresh-png-image_15990758.png" alt="">
+                <br>Flavor Tells A Story
+            </header>
+            <p class="description">Fresh ingredients, authentic recipes,<br> and unforgettable moments served on every plate.</p>
+            <button class="explor">
+                Explor More 
+                <img width="20px" src="https://img.icons8.com/?size=100&id=85165&format=png&color=000000" alt="">
+            </button>
+        </div>
+
+    </div>
+
+    <div class="popular-menu">
+        <p class="menu-text">Popular Menu</p>
+
+        <div class="container">
+            <div class="card">
+
+                <div class="box">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrSlxokfH2rPpwRpej-BWehCQFLlILhUInzEa7CgVfFJQUd3unzHApEC8_&s=10" alt="Pizza">
+                    <div class="details">
+                        <h4>Pizza</h4>
+                        <p>Crispy golden chicken seasoned with special spices.</p>
+                        <p class="price">10.00$</p>
+                    </div>
                 </div>
-                <p>(+855)123 456 789</p>
-                <button class="book">Book room</button>
-            </div>
-        </div>
 
-        <div class="banner">
-            <div>
-                <header class="slogen">
-                    Taste The Best
-                    <img width="40px" src="https://png.pngtree.com/png-clipart/20250419/original/pngtree-delicious-shrimp-platter-with-chili-and-garnish-png-image_20739798.png" alt=""> 
-                    From local<br> favorites
-                    Where Every
-                    <img width="40px" src="https://png.pngtree.com/png-clipart/20240912/original/pngtree-big-piece-of-grilled-meat-on-a-wooden-plate-and-fresh-png-image_15990758.png" alt="">
-                    <br>Flavor Tells A Story
-                </header>
-                <p class="description">Fresh ingredients, authentic recipes,<br> and unforgettable moments served on every plate.</p>
-            </div>
-
-        </div>
-
-        <div class="popular-menu">
-            <p class="menu-text">Popular Menu</p>
-
-            <div class="container">
-                <div class="card">
-
-                    <div class="box">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrSlxokfH2rPpwRpej-BWehCQFLlILhUInzEa7CgVfFJQUd3unzHApEC8_&s=10" alt="Pizza">
-                        <div class="details">
-                            <h4>Pizza</h4>
-                            <p>Crispy golden chicken seasoned with special spices.</p>
-                            <p class="price">10.00$</p>
-                        </div>
+                <div class="box">
+                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                    <div class="details">
+                        <h4>Pizza</h4>
+                        <p>Crispy golden chicken seasoned with special spices.</p>
+                        <p class="price">10.00$</p>
                     </div>
-
-                    <div class="box">
-                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                        <div class="details">
-                            <h4>Pizza</h4>
-                            <p>Crispy golden chicken seasoned with special spices.</p>
-                            <p class="price">10.00$</p>
-                        </div>
+                </div>
+                <div class="box">
+                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                    <div class="details">
+                        <h4>Pizza</h4>
+                        <p>Crispy golden chicken seasoned with special spices.</p>
+                        <p class="price">10.00$</p>
                     </div>
-                    <div class="box">
-                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                        <div class="details">
-                            <h4>Pizza</h4>
-                            <p>Crispy golden chicken seasoned with special spices.</p>
-                            <p class="price">10.00$</p>
-                        </div>
+                </div>
+                <div class="box">
+                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                    <div class="details">
+                        <h4>Pizza</h4>
+                        <p>Crispy golden chicken seasoned with special spices.</p>
+                        <p class="price">10.00$</p>
                     </div>
-                    <div class="box">
-                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                        <div class="details">
-                            <h4>Pizza</h4>
-                            <p>Crispy golden chicken seasoned with special spices.</p>
-                            <p class="price">10.00$</p>
-                        </div>
+                </div>
+                <div class="box">
+                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                    <div class="details">
+                        <h4>Pizza</h4>
+                        <p>Crispy golden chicken seasoned with special spices.</p>
+                        <p class="price">10.00$</p>
                     </div>
-                    <div class="box">
-                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                        <div class="details">
-                            <h4>Pizza</h4>
-                            <p>Crispy golden chicken seasoned with special spices.</p>
-                            <p class="price">10.00$</p>
-                        </div>
+                </div>
+                <div class="box">
+                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                    <div class="details">
+                        <h4>Pizza</h4>
+                        <p>Crispy golden chicken seasoned with special spices.</p>
+                        <p class="price">10.00$</p>
                     </div>
-                    <div class="box">
-                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                        <div class="details">
-                            <h4>Pizza</h4>
-                            <p>Crispy golden chicken seasoned with special spices.</p>
-                            <p class="price">10.00$</p>
-                        </div>
-                    </div>
-                    <div class="box">
-                        <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                        <div class="details">
-                            <h4>Pizza</h4>
-                            <p>Crispy golden chicken seasoned with special spices.</p>
-                            <p class="price">10.00$</p>
-                        </div>
+                </div>
+                <div class="box">
+                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
+                    <div class="details">
+                        <h4>Pizza</h4>
+                        <p>Crispy golden chicken seasoned with special spices.</p>
+                        <p class="price">10.00$</p>
                     </div>
                 </div>
             </div>

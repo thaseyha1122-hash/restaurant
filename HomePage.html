@@ -54,10 +54,28 @@
             padding: 15px;
         }
 
+        .menu-header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 30px;
+        }
+
+        .view-all{
+            padding: 8px 10px;
+            border-radius: 15px;
+            border: none;
+            background-color: #db7390;
+            color: white;
+        }
+
+        .view-all:hover{
+            background-color: #c25876;
+        }
+
         .menu-text{
             font-size: 30px;
             font-weight: bold;
-            padding: 20px 30px;
         }
 
         .card{
@@ -75,9 +93,7 @@
             box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
             border-radius: 10px;
             padding: 10px;
-            position: relative;
             min-width: 250px;
-            position: relative;
         }
 
         .box h4{
@@ -154,7 +170,10 @@
 
     </div>
     <div class="popular-menu">
-        <p class="menu-text">Popular Menu</p>
+        <div class="menu-header">
+            <p class="menu-text">Popular Menu</p>
+            <a href="menu.html"><button class="view-all" >View All</button></a>
+        </div>
 
         <div class="container">
             <div class="card">
@@ -216,6 +235,17 @@
                         <p class="price">10.00$</p>
                     </div>
                 </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="popular-menu">
+        <p class="menu-text">Popular Menu</p>
+
+        <div class="container">
+            <div class="card">
+
             </div>
         </div>
     </div>

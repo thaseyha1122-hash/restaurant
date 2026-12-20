@@ -25,7 +25,10 @@
             margin-bottom: 20px;
             position: sticky;  /* Feeze on the top 0 when user scoll down*/
             top: 0;
+<<<<<<< HEAD
+=======
             
+>>>>>>> f705177270054821d82e0224f9c4bcba34c9bb49
         }
 
         .link{

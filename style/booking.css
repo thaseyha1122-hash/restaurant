@@ -45,23 +45,12 @@ body {
 }
 
 
-<<<<<<< HEAD
 .status h4 {
-=======
-.status>h4 {
->>>>>>> f705177270054821d82e0224f9c4bcba34c9bb49
     color: #87364E;
 }
 
 
-<<<<<<< HEAD
 .box p {
-=======
-
-
-
-.box>p {
->>>>>>> f705177270054821d82e0224f9c4bcba34c9bb49
     padding-left: 10px;
     color: rgb(153, 144, 144);
 }
@@ -90,7 +79,6 @@ body {
 }
 
 
-<<<<<<< HEAD
 .btn {
     width: 100%;
     padding: 12px 16px;
@@ -122,6 +110,3 @@ body {
     cursor: not-allowed;
     transform: none;
 }
-
-=======
->>>>>>> f705177270054821d82e0224f9c4bcba34c9bb49

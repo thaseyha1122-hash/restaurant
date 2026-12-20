@@ -45,15 +45,12 @@ body {
 }
 
 
-.status>h4 {
+.status h4 {
     color: #87364E;
 }
 
 
-
-
-
-.box>p {
+.box p {
     padding-left: 10px;
     color: rgb(153, 144, 144);
 }
@@ -82,3 +79,34 @@ body {
 }
 
 
+.btn {
+    width: 100%;
+    padding: 12px 16px;
+    margin-top: 16px;
+    background-color: #7D2E46;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+    background-color: #632236;
+    transform: translateY(-1px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+
+.btn:disabled {
+    background-color: #E2E8F0;
+    color: #94A3B8;
+    cursor: not-allowed;
+    transform: none;
+}

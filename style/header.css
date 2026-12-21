@@ -42,13 +42,13 @@
             font-size: 20px ;
         }
 
-        a{
+        .page{
             text-decoration: none;
             color: white;
             transition: 0.3s;
         }
 
-        a:hover{
+        .page:hover{
             font-size: larger;
         }
 

@@ -58,6 +58,7 @@
             color: rgba(0, 0, 0, 0.688);
             border: none;
             cursor: pointer;
+            text-decoration: none;
         }
 
         .book:hover{

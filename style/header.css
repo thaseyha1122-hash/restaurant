@@ -41,13 +41,13 @@
             font-size: 20px ;
         }
 
-        .link a{
+        .page{
             text-decoration: none;
             color: white;
             transition: 0.3s;
         }
 
-        .link a:hover{
+        .page:hover{
             font-size: larger;
         }
 
@@ -58,6 +58,11 @@
             color: rgba(0, 0, 0, 0.688);
             border: none;
             cursor: pointer;
+        }
+
+        .book:hover{
+            font-size: medium;
+            background: #ebcdd6;
         }
 
         .search{

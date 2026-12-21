@@ -110,3 +110,11 @@ body {
     cursor: not-allowed;
     transform: none;
 }
+
+/* media */
+@media(max-width: 767px){
+    .mid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+}

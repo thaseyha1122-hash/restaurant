@@ -25,7 +25,6 @@
             margin-bottom: 20px;
             position: sticky;  /* Feeze on the top 0 when user scoll down*/
             top: 0;
-            
         }
 
         .link{
@@ -52,11 +51,11 @@
             font-size: larger;
         }
 
-        .book{
+        .link .book{
             padding: 10px 15px;
             border-radius: 10px;
             background: white;
-            color: black;
+            color: rgba(0, 0, 0, 0.688);
             border: none;
             cursor: pointer;
         }

@@ -27,6 +27,11 @@
             top: 0;
         }
 
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
         .link{
             color: white;
             display: none;
@@ -41,13 +46,13 @@
             font-size: 20px ;
         }
 
-        .link a{
+        .page{
             text-decoration: none;
             color: white;
             transition: 0.3s;
         }
 
-        .link a:hover{
+        .page:hover{
             font-size: larger;
         }
 
@@ -58,6 +63,12 @@
             color: rgba(0, 0, 0, 0.688);
             border: none;
             cursor: pointer;
+            text-decoration: none;
+        }
+
+        .book:hover{
+            font-size: medium;
+            background: #ebcdd6;
         }
 
         .search{
@@ -78,11 +89,18 @@
 
         
 
-        @media(min-width: 768px){
+        @media(min-width: 769px){
             .link{
                 display: flex;
             }
             .hamburger{
                 display: none;
+            }
+        }
+        
+
+        @media(min-width: 768px){
+            .link{
+                gap: 15px;
             }
         }

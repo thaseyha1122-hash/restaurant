@@ -5,155 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style/header.css">
     <link rel="stylesheet" href="style/footer.css">
-    <title>Document</title>
-
-    <style>
-
-        body {
-            background-color: #FFF0F0;
-        }
-
-        .box {
-            background-color: #ffffff;
-            max-width: 500px;
-            border-radius: 16px;
-            padding: 22px;
-            box-shadow: 0 4px 12px rgba(169, 68, 96, 0.08);
-            margin-left: 500px;
-        }
-        
-        .con {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 8px;
-        }
-
-        .con p {
-            font-size: 13px;
-            color: #555555;
-        }
-
-        .con h5 {
-            font-size: 13px;
-            color: #1a1a1a;
-        }
-
-        .con h6 {
-            font-size: 13px;
-            color: #A94460;
-            cursor: pointer;
-        }
-
-        .detail {
-            margin-top: 15px;
-        }
-
-        .order {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 4px 0;
-        }
-
-        .order > p {
-            font-size: 13px;
-            font-weight: 500;
-            color: #222222;
-        }
-
-        .o-detail {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .o-detail p:nth-child(1),
-        .o-detail p:nth-child(3) {
-            width: 22px;
-            height: 22px;
-            background-color: #f3e6ea;
-            color: #87364E;
-            border-radius: 5px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-weight: bold;
-            font-size: 13px;
-            cursor: pointer;
-            user-select: none;
-        }
-
-        .o-detail p:nth-child(1):hover,
-        .o-detail p:nth-child(3):hover {
-            background-color: #A94460;
-            color: #ffffff;
-        }
-
-        .o-detail p:nth-child(2) {
-            font-size: 13px;
-            font-weight: bold;
-        }
-
-        .o-detail p:nth-child(4) {
-            font-size: 13px;
-            font-weight: bold;
-            min-width: 38px;
-            text-align: right;
-        }
-
-        .t-detail {
-            background-color: #fdf4f7;
-            border: 1px solid #f2d5de;
-            border-radius: 10px;
-            padding: 12px;
-            margin: 12px 0;
-            display: grid;
-            grid-template-columns: 1fr auto;
-            align-items: center;
-        }
-
-        .t-detail h3 {
-            font-size: 14px;
-            color: #1a1a1a;
-        }
-
-        .t-detail p {
-            grid-column: 1 / 2;
-            font-size: 11px;
-            color: #666666;
-            margin-top: 2px;
-        }
-
-        .t-detail h6 {
-            grid-column: 2 / 3;
-            grid-row: 1 / 3;
-            font-size: 16px;
-            color: #A94460;
-        }
-
-        .btn {
-            width: 100%;
-            margin-top: 15px;
-            padding: 13px;
-            background-color: #3d6e4d;
-            color: #ffffff;
-            border: none;
-            border-radius: 10px;
-            font-size: 14px;
-            font-weight: bold;
-            cursor: pointer;
-        }
-
-        .btn:hover {
-            background-color: #0f2315;
-        }
-
-    </style>
+    <link rel="stylesheet" href="style/confirmed.css">
+    <title>Booking Summary</title>
 
 </head>
 <body>
-    
 
     <div class="nav">
         <div class="logo">
@@ -163,207 +19,122 @@
 
         <div class="link">
             <a class="page" href="HomePage.html">Home</a>
-            <a class="page"  href="menu.html">Menu</a>
-            <a class="page"  href="about.html">About Us</a>
-            <a class="page"  href="contact.html">Contact</a>
+            <a class="page" href="menu.html">Menu</a>
+            <a class="page" href="about.html">About Us</a>
+            <a class="page" href="contact.html">Contact</a>
             <div class="search">
                 <input id="search" type="text" placeholder="Search">
                 <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
             </div>
-            <a class="book" href="Booking.html">Book room</a>
-            <a href="profile.html">Profile</a>
+            <a class="page" href="profile.html">Profile</a>
         </div>
-       <div class="hamburger">☰</div>
+        <div class="hamburger">☰</div>
     </div>
 
-
     <div class="container">
+
         <div class="box">
-            <h4>Booking & 30% pre-payment summary</h4>
-            <p>Review your selected seat and attached pre-ordered dishes.</p>
+            <div class="receipt-header">
+                <h3>Ruqua Restaurant</h3>
+                <h4>Booking & 30% Pre-Payment Receipt</h4>
+                <p>Phnom Penh, Cambodia • (+855) 123 456 789</p>
+            </div>
             <hr>
+
             <div class="confirm">
                 <div class="con">
-                    <p>selected seat </p>
+                    <p>Receipt No.</p>
+                    <h5>#RQ-20261223</h5>
+                </div>
+                <div class="con">
+                    <p>Issued Date</p>
+                    <h5>Dec 23, 2026 - 01:21 AM</h5>
+                </div>
+                <div class="con">
+                    <p>Selected Seat</p>
                     <h5>Table 04 - Window seat</h5>
                 </div>
                 <div class="con">
-                    <p>Reservation time </p>
+                    <p>Reservation Time</p>
                     <h5>Dec 17, 2026 - 5:30 PM</h5>
                 </div>
                 <div class="con">
-                    <p>Party size </p>
+                    <p>Party Size</p>
                     <h5>5 Guests</h5>
                 </div>
             </div>
 
             <div class="detail">
-                <div class="con">
-                    <h4>Pre-Ordered Food & Drinks</h4>
-                    <h6>+ add more</h6>
-                </div>
                 <hr>
+                <h4>Pre-Ordered Food & Drinks</h4>
+                <hr>
+
+                <div class="order-head">
+                    <p>Item</p>
+                    <p>Qty</p>
+                    <p>Amount</p>
+                </div>
+                <hr class="solid">
+
                 <div class="orders">
                     <div class="order">
                         <p>Bay Sach Chrouk</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
+                        <p>1</p>
+                        <p>$10.00</p>
                     </div>
-                    <hr>
+                    <hr class="solid">
                     <div class="order">
                         <p>Kuy Teav Sach Kor</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
+                        <p>1</p>
+                        <p>$10.00</p>
                     </div>
-                    <hr>
+                    <hr class="solid">
                     <div class="order">
                         <p>Nom Banh Chok</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
+                        <p>1</p>
+                        <p>$10.00</p>
                     </div>
-                    <hr>
-                    <div class="order">
-                        <p>Coke</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>2$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Kuy Teav Sach Kor</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Nom Banh Chok</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Coke</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>2$</p>
-                        </div>
-                    </div>
-                    <hr>
+                    <hr class="solid">
                     <div class="order">
                         <p>Bay Sach Chrouk</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
+                        <p>1</p>
+                        <p>$10.00</p>
                     </div>
-                    <hr>
+                    <hr class="solid">
                     <div class="order">
                         <p>Kuy Teav Sach Kor</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
+                        <p>1</p>
+                        <p>$10.00</p>
                     </div>
-                    <hr>
+                    <hr class="solid">
                     <div class="order">
                         <p>Nom Banh Chok</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Coke</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>2$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Kuy Teav Sach Kor</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Nom Banh Chok</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Coke</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>2$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="con">
-                        <p>Total pre-order amount</p>
-                        <h6>11.5$</h6>
-                    </div>
-                    <div class="t-detail">
-                        <h3>30% deposit due now</h3>
-                        <p>Pay now to secure your space & kitchen prep</p>
-                        <h6>3.45$</h6>
-                    </div>
-                    <div class="con">
-                        <p>Remaining 70% (Pays at the restaurant)</p>
-                        <h6>8.05$</h6>
+                        <p>1</p>
+                        <p>$10.00</p>
                     </div>
                 </div>
+
+                <hr>
+
+                <div class="totals">
+                    <div class="con">
+                        <p>Total Pre-Order Amount</p>
+                        <h5>$60.00</h5>
+                    </div>
+                    <div class="con total-highlight">
+                        <p>30% Pre-Payment Due</p>
+                        <h5>$18.00</h5>
+                    </div>
+                    <div class="con">
+                        <p>Remaining Balance (Pay at Restaurant)</p>
+                        <h5>$42.00</h5>
+                    </div>
+                </div>
+
+                <hr>
+                <p class="receipt-footer">Thank you for dining with Ruqua! Please show this receipt upon arrival.</p>
             </div>
-
-            <button class="btn">Confirm & pay 30% deposit</button>
-
         </div>
-
     </div>
 
 
@@ -386,14 +157,12 @@
                 <a href="about.html">About</a>
                 <a href="#">Contact</a>
             </div>
-
-             <div class="footer-contact">
+            <div class="footer-contact">
                 <h3>Contact Us</h3>
                 <p>Phone: (+855) 123 456 789</p>
                 <p>Email: info@ruqua.com</p>
                 <p>Location: Phnom Penh, Cambodia</p>
             </div>
-
             <div class="social">
                 <h3>Our Social</h3>
                 <a href="https://t.me/MURUCambodia">Telegram</a>
@@ -406,8 +175,6 @@
             <p>© 2026 Ruqua Restaurant. All rights reserved.</p>
         </div>
     </footer>
-
-
 
 </body>
 </html>

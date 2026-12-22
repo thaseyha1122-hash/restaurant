@@ -610,5 +610,16 @@
     </footer>
 
 
+    <script>
+        const bookButtons = document.querySelectorAll('.btn');
+
+        bookButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                window.location.href = 'book_confirmed.html';
+            });
+        });
+    </script>
+
+
 </body>
 </html>

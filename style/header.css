@@ -49,12 +49,10 @@
         .page{
             text-decoration: none;
             color: white;
-            transition: 0.3s;
+            
         }
 
-        .page:hover{
-            font-size: larger;
-        }
+        
 
         .link .book{
             padding: 10px 15px;

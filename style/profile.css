@@ -133,31 +133,3 @@
     }
 }
 
-/* Small Phones */
-@media (max-width: 380px) {
-
-    .information {
-        padding: 15px 12px;
-    }
-
-    .info-header h2 {
-        font-size: 16px;
-    }
-
-    .edit-btn {
-        font-size: 11px;
-        padding: 8px;
-    }
-
-    .info-grid {
-        gap: 8px;
-    }
-
-    .info-grid > div {
-        padding: 10px 8px;
-    }
-
-    .info-grid p {
-        font-size: 12px;
-    }
-}

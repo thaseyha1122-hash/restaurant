@@ -82,7 +82,7 @@
 
         .card{
             gap: 15px;
-            margin: 0 20px;
+            /* margin: 0 20px; */
             overflow-x: scroll;
             scrollbar-width: none;
             display: flex; 
@@ -164,7 +164,7 @@
             <p class="name">Ruqua</p>
         </div>
 
-        <div class="link" id="navLinks">
+        <div class="link">
             <a class="page" href="HomePage.html">Home</a>
             <a class="page"  href="menu.html">Menu</a>
             <a class="page"  href="about.html">About Us</a>
@@ -175,16 +175,8 @@
             <a class="book" href="Booking.html">Book room</a>
             <a class="page" href="profile.html">Profile</a>
         </div>
-       <div class="hamburger" id="hamburger">☰</div>
+       <div class="hamburger">☰</div>
     </div>
-    <script>
-        const hamburger = document.getElementById("hamburger");
-        const navLinks = document.getElementById("navLinks");
-
-        hamburger.addEventListener("click", () => {
-            navLinks.classList.toggle("active");
-        });
-    </script>
 
     <div class="banner">
         <div>
@@ -212,75 +204,18 @@
 
         <div class="container">
             <div class="card">
-
-                <div class="box">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrSlxokfH2rPpwRpej-BWehCQFLlILhUInzEa7CgVfFJQUd3unzHApEC8_&s=10" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
+                <section class="food-section">
+                    <div class="card" id="main-course">
+                        <!-- display javascrip data -->
                     </div>
-                </div>
-
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
+                    
+                </section>
+                <!-- food rice and noddle category -->
+                <section class="food-section" >
+                    <div class="card" id="rice-noodle">
+                        <!-- show rice noodle data from javascript  -->
                     </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-
-    <div class="popular-menu">
-        <p class="menu-text">Popular Menu</p>
-
-        <div class="container">
-            <div class="card">
-
+                </section>
             </div>
         </div>
     </div>
@@ -291,7 +226,7 @@
                 <h2>Ruqua</h2>
                 <p>Fresh food, great taste, and happy moments in every meal.</p>
                 <div class="icon">
-                    <a class="page" href="https://t.me/MURUCambodia"><img src="assets/telegram.png" alt="telegram"></a>
+                    <a class="page" aria-current="page" href="https://t.me/MURUCambodia"><img src="assets/telegram.png" alt="telegram"></a>
                     <a class="page" href=""><img src="assets/facebook.png" alt="facebook"></a>
                     <a class="page" href=""><img src="assets/tiktok.png" alt="tiktok"></a>
                     <a class="page" href=""><img src="assets/instagram.png" alt="instagram"></a>
@@ -324,6 +259,7 @@
         </div>
     </footer>
 
-    <script src="./popularMenu.js"></script>
+    <script src="JavaScript/menuData.js"></script>
+    <script src="JavaScript/drink.js"></script>
 </body>
 </html>

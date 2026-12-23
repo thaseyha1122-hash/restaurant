@@ -123,18 +123,31 @@
 
     <script>
         const bookButtons = document.querySelectorAll('.btn');
-        const fields = [
-            document.getElementById('name'),
-            document.getElementById('phone'),
-            document.getElementById('date'),
-            document.getElementById('time'),
-            document.getElementById('size')
-        ];
+        const nameInput = document.getElementById('name');
+        const phoneInput = document.getElementById('phone');
+        const dateInput = document.getElementById('date');
+        const timeInput = document.getElementById('time');
+        const sizeInput = document.getElementById('size');
 
-        // Remove red border as soon as the user types or picks a value
+        const fields = [nameInput, phoneInput, dateInput, timeInput, sizeInput];
+
+        // Helper to trigger the shake animation
+        function triggerShake(input) {
+            input.classList.remove('input-error');
+            void input.offsetWidth; // Restarts animation on repeated clicks
+            input.classList.add('input-error');
+        }
+
+        // Remove red border when the user fixes the input
         fields.forEach(input => {
             input.addEventListener('input', () => {
-                input.classList.remove('input-error');
+                if (input === sizeInput) {
+                    if (parseInt(input.value) >= 1) {
+                        input.classList.remove('input-error');
+                    }
+                } else if (input.value.trim()) {
+                    input.classList.remove('input-error');
+                }
             });
         });
 
@@ -142,27 +155,31 @@
             button.addEventListener('click', (e) => {
                 e.preventDefault();
 
-                let hasEmptyField = false;
+                let hasError = false;
 
-                // Check each input and shake any empty box
+                // 1. Check all fields for empty values
                 fields.forEach(input => {
                     if (!input.value.trim()) {
-                        hasEmptyField = true;
-                        input.classList.remove('input-error');
-                        void input.offsetWidth; // Restarts the animation on repeated clicks
-                        input.classList.add('input-error');
+                        hasError = true;
+                        triggerShake(input);
                     }
                 });
 
-                // Stop here if any field is empty
-                if (hasEmptyField) return;
+                // 2. Check if party size is smaller than 1
+                const partySize = parseInt(sizeInput.value);
+                if (isNaN(partySize) || partySize < 1) {
+                    hasError = true;
+                    triggerShake(sizeInput);
+                }
+
+                if (hasError) return;
 
                 const bookingData = {
-                    name: document.getElementById('name').value.trim(),
-                    phone: document.getElementById('phone').value.trim(),
-                    date: document.getElementById('date').value,
-                    time: document.getElementById('time').value,
-                    size: document.getElementById('size').value
+                    name: nameInput.value.trim(),
+                    phone: phoneInput.value.trim(),
+                    date: dateInput.value,
+                    time: timeInput.value,
+                    size: partySize
                 };
 
                 // Generate daily sequential receipt number starting from 001
@@ -192,6 +209,7 @@
             });
         });
     </script>
+
 
 
 

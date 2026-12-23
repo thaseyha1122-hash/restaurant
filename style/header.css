@@ -1,4 +1,4 @@
-        *{
+        * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -6,24 +6,25 @@
         }
 
         /* Navbar */
-        .logo{
+        .logo {
             display: flex;
         }
 
-        .name{
+        .name {
             color: white;
             font-weight: bold;
             font-size: 20px;
         }
 
-        .nav{
+        .nav {
             padding: 10px 30px 10px 30px;
-            background:#A94460;
+            background: #A94460;
             display: flex;
             justify-content: space-between;
             align-items: center;
             margin-bottom: 20px;
-            position: sticky;  /* Feeze on the top 0 when user scoll down*/
+            position: sticky;
+            /* Feeze on the top 0 when user scoll down*/
             top: 0;
         }
 
@@ -32,7 +33,7 @@
             color: white;
         }
 
-        .link{
+        .link {
             color: white;
             display: none;
             gap: 30px;
@@ -40,11 +41,13 @@
             /* hide all button link by  responsive */
             /* display: none; */
         }
-        .hamburger{
+
+        .hamburger {
             display: block;
             color: white;
-            font-size: 20px ;
-        } 
+            font-size: 20px;
+        }
+
         .link.active {
             display: flex;
             flex-direction: column;
@@ -60,15 +63,16 @@
             background: #A94460;
             z-index: 1000;
         }
-        .page{
+
+        .page {
             text-decoration: none;
             color: white;
-            
+
         }
 
-        
 
-        .link .book{
+
+        .link .book {
             padding: 10px 15px;
             border-radius: 10px;
             background: white;
@@ -78,12 +82,12 @@
             text-decoration: none;
         }
 
-        .book:hover{
+        .book:hover {
             font-size: medium;
             background: #ebcdd6;
         }
 
-        .search{
+        .search {
             border-radius: 10px;
             padding: 10px;
             background-color: #f9f3f5;
@@ -93,25 +97,26 @@
             justify-content: space-between;
         }
 
-        #search{
+        #search {
             border: none;
             background-color: #f9f3f5;
             outline: none;
         }
 
-        
 
-        @media(min-width: 769px){
-            .link{
+
+        @media(min-width: 767px) {
+            .link {
                 display: flex;
                 gap: 15px;
             }
-            .hamburger{
+
+            .hamburger {
                 display: none;
             }
-            
+
         }
-        
+
         @media (max-width: 767px) {
 
             .link.active {
@@ -145,6 +150,60 @@
             }
 
             /* Fix search input */
+            .search input {
+                width: 100%;
+                min-width: 0;
+            }
+        }
+
+        /* Keep navbar above other content */
+        .nav {
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+        }
+
+        @media (max-width: 767px) {
+
+            .link.active {
+                display: flex;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 20px;
+
+                position: absolute;
+                top: 100%;
+                right: 0;
+
+                width: 250px;
+                max-width: 100vw;
+                padding: 20px;
+                background: #A94460;
+
+                z-index: 10000;
+                max-height: calc(100dvh - 60px);
+                overflow-y: auto;
+            }
+
+            /* Search at the top */
+            .link .search {
+                order: -1;
+                width: 100%;
+            }
+
+            /* Other links */
+            .link .page {
+                order: 0;
+            }
+
+            /* Book room at the bottom */
+            .link .book {
+                order: 1;
+                width: 100%;
+                text-align: center;
+            }
+
+            /* Search input */
             .search input {
                 width: 100%;
                 min-width: 0;

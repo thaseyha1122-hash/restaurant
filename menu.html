@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,51 +11,58 @@
     <!-- khmer font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" rel="stylesheet">
-   
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
     <style>
-        
-        html{
-            scroll-behavior: smooth;   /* it scolls smoothly without jump to scection */
+        html {
+            scroll-behavior: smooth;
+            /* it scolls smoothly without jump to scection */
         }
-        .container{
+
+        .container {
             background-color: #FCE4EC;
             padding: 10px;
-           
+
         }
 
         /* Menu */
-        .menu{
+        .menu {
             font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
             margin: 15px;
         }
-        .menu h1{
+
+        .menu h1 {
             font-size: 30px;
         }
-        .menu p{
+
+        .menu p {
             font-size: 15px;
             color: rgb(137, 132, 132);
         }
+
         /* category design */
-        .category{
+        .category {
             position: sticky;
             top: 45px;
-            
+
         }
-        .category ul{
+
+        .category ul {
             display: flex;
             flex-direction: row;
             background-color: #FCE4EC;
             padding: 15px 0;
             list-style: none;
             overflow-x: auto;
-            
+
         }
+
         .category ul li {
             flex-shrink: 0;
         }
 
-        .category ul li a{
+        .category ul li a {
             text-decoration: none;
             border: 2px solid #A94460;
             margin: 10px 20px;
@@ -70,45 +78,61 @@
             background-color: #87364E;
             color: white;
         }
+
         .category ul li a.active {
             background-color: #87364E;
             color: white;
             border-color: #87364E;
         }
+
         /* section design */
-        
-        .card{
-            scroll-margin-top: 160px; /*add space 130px between above the category */
+
+        .card {
+            scroll-margin-top: 160px;
+            /*add space 130px between above the category */
         }
+
         .food-section h2 {
             font-size: 25px;
             color: #A94460;
-            border-bottom: 2px solid #A94460;   
+            border-bottom: 2px solid #A94460;
             padding-bottom: 10px;
-            margin : 20px 0; 
+            margin: 20px 0;
             text-align: center;
         }
-        .card{
+
+        .card {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 15px;
             margin: 0px;
         }
 
-        .box{
+        .category {
+            position: sticky;
+            top: 45px;
+        }
+
+        .category {
+            position: sticky;
+            top: 60px;
+            z-index: 100;
+        }
+
+        .box {
             background-color: rgb(255, 255, 255);
             box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
             border-radius: 10px;
             padding: 10px;
         }
-        
-        .box h4{
+
+        .box h4 {
             font-size: 20px;
             font-family: Verdana, Geneva, Tahoma, sans-serif;
             margin: 0 0 6px 0;
         }
 
-        .box img{
+        .box img {
             width: 100%;
             /* height: 300px; */
             object-fit: cover;
@@ -116,23 +140,25 @@
             border-radius: 15px;
         }
 
-        .details{
+        .details {
             padding: 8px 5px 5px;
         }
-        .details h4{
-            font-family:"Noto Sans Khmer", sans-serif;    
+
+        .details h4 {
+            font-family: "Noto Sans Khmer", sans-serif;
             /* khmer font apply for food title name */
         }
-        .details p{
+
+        .details p {
             color: #241717;
             font-size: 13px;
             margin-bottom: 0px;
-            font-family:"Noto Sans Khmer", sans-serif; 
-           
+            font-family: "Noto Sans Khmer", sans-serif;
+
 
         }
 
-        .details .price{
+        .details .price {
             color: #A94460;
             font-weight: bold;
             font-size: 20px;
@@ -140,25 +166,71 @@
             margin-bottom: 0;
         }
 
-        @media (min-width: 800px){
-            .card{
+        @media (min-width: 800px) {
+            .card {
                 grid-template-columns: repeat(3, 1fr);
                 scroll-margin-top: 180px;
             }
-            .category{
-                top:60px
+
+            .category {
+                top: 60px
             }
         }
-        @media(min-width: 1200px){
-            .card{
+
+        @media(min-width: 1200px) {
+            .card {
                 grid-template-columns: repeat(4, 1fr);
             }
-            .category{
+
+            .category {
                 top: 60px;
             }
         }
+
+        @media (max-width: 767px) {
+            .category {
+                margin: 0;
+                padding: 0;
+            }
+
+            .category ul {
+                display: flex;
+                gap: 10px;
+                padding: 10px;
+                margin: 0;
+                overflow-x: auto;
+                scrollbar-width: none;
+            }
+
+            .category ul::-webkit-scrollbar {
+                display: none;
+            }
+
+            .category ul li a {
+                display: block;
+                margin: 0;
+                padding: 8px 12px;
+                white-space: nowrap;
+            }
+            
+            /* Remove space below Ruqua navbar */
+            .nav {
+                margin-bottom: 0;
+            }
+
+            /* Category directly below navbar */
+            .category {
+                top: 45px;
+                margin: 0;
+                padding: 0;
+            }
+    
+            
+
+        }
     </style>
 </head>
+
 <body>
     <!-- image size 1024 x 1024 -->
     <div class="nav">
@@ -169,8 +241,8 @@
 
         <div class="link" id="navLinks">
             <a class="page" href="HomePage.html">Home</a>
-            <a class="page"  href="menu.html">Menu</a>
-            <a class="page"  href="about.html">About Us</a>
+            <a class="page" href="menu.html">Menu</a>
+            <a class="page" href="about.html">About Us</a>
             <div class="search">
                 <input id="search" type="text" placeholder="Search">
                 <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
@@ -178,7 +250,7 @@
             <a class="book" href="Booking.html">Book room</a>
             <a class="page" href="profile.html">Profile</a>
         </div>
-       <div class="hamburger" id="hamburger">☰</div>
+        <div class="hamburger" id="hamburger">☰</div>
     </div>
     <script>
         const hamburger = document.getElementById("hamburger");
@@ -194,16 +266,16 @@
         <p>Explore our delicious food selection</p>
     </div>
     <div class="category">
-            <ul>
-                <li><a href="#all">All</a></li>
-                <li><a href="#main-course">Main Courses</a></li>
-                <li><a href="#rice-noodle">Rice & Noodles</a></li>
-                <li><a href="#vegetable">Vegetables</a></li>
-                <li><a href="#soup">Soups</a></li>
-                <li><a href="#sea-food">Seafood</a></li>
-                <li><a href="#dessert">Desserts</a></li>
-                <li><a href="#beverage">Beverages</a></li>
-            </ul>
+        <ul>
+            <li><a href="#all">All</a></li>
+            <li><a href="#main-course">Main Courses</a></li>
+            <li><a href="#rice-noodle">Rice & Noodles</a></li>
+            <li><a href="#vegetable">Vegetables</a></li>
+            <li><a href="#soup">Soups</a></li>
+            <li><a href="#sea-food">Seafood</a></li>
+            <li><a href="#dessert">Desserts</a></li>
+            <li><a href="#beverage">Beverages</a></li>
+        </ul>
     </div>
     <div class="container">
         <section class="food-section">
@@ -211,43 +283,43 @@
             <div class="card" id="main-course">
                 <!-- display javascrip data -->
             </div>
-            
+
         </section>
         <!-- food rice and noddle category -->
-        <section class="food-section" >
+        <section class="food-section">
             <h2>Rice & Noodle</h2>
             <div class="card" id="rice-noodle">
                 <!-- show rice noodle data from javascript  -->
             </div>
         </section>
         <!-- Vigetable -->
-        <section class="food-section" >
+        <section class="food-section">
             <h2>Vegetable</h2>
             <div class="card" id="vegetable">
             </div>
         </section>
         <!-- Soups -->
-        <section class="food-section" >
+        <section class="food-section">
             <h2>Soups</h2>
             <div class="card" id="soup">
             </div>
         </section>
 
         <!-- seafood -->
-        <section class="food-section" >
+        <section class="food-section">
             <h2>Sea Foods</h2>
             <div class="card" id="sea-food">
-                
+
             </div>
         </section>
         <!-- dessert -->
         <section class="food-section">
             <h2>Desserts</h2>
-            <div class="card"  id="dessert">
+            <div class="card" id="dessert">
             </div>
         </section>
         <!-- beverage -->
-        <section class="food-section" >
+        <section class="food-section">
             <h2>Beverage</h2>
             <div class="card" id="beverage">
             </div>
@@ -273,7 +345,7 @@
                 <a class="page" href="about.html">About Us</a>
             </div>
 
-             <div class="footer-contact">
+            <div class="footer-contact">
                 <h3>Contact Us</h3>
                 <p>Phone: (+855) 123 456 789</p>
                 <p>Email: info@ruqua.com</p>
@@ -294,16 +366,16 @@
     </footer>
 
 </body>
-    <script>
-        const links = document.querySelectorAll(".category ul li a");
+<script>
+    const links = document.querySelectorAll(".category ul li a");
 
-        links.forEach(link => {
-            link.addEventListener("click", function() {
-                links.forEach(item => item.classList.remove("active"));
-                this.classList.add("active");
-            });
+    links.forEach(link => {
+        link.addEventListener("click", function () {
+            links.forEach(item => item.classList.remove("active"));
+            this.classList.add("active");
         });
-    </script>
-    <script src="JavaScript/menuData.js"></script>
-</html>
+    });
+</script>
+<script src="JavaScript/menuData.js"></script>
 
+</html>

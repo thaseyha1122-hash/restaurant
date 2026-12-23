@@ -6,12 +6,18 @@
     <title>Ruqua - Menu</title>
     <link rel="stylesheet" href="style/header.css">
     <link rel="stylesheet" href="style/footer.css">
+   
     <style>
-        /* Menu */
+        
+        html{
+            scroll-behavior: smooth;   /* it scolls smoothly without jump to scection */
+        }
         .container{
             background-color: #FCE4EC;
             padding: 10px;
+           
         }
+        /* Menu */
         .menu{
             font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
             margin: 15px;
@@ -58,6 +64,11 @@
             background-color: #87364E;
             color: white;
         }
+        .category ul li a.active {
+            background-color: #87364E;
+            color: white;
+            border-color: #87364E;
+        }
         /* section design */
         
         .food-section{
@@ -69,6 +80,7 @@
             border-bottom: 2px solid #A94460;   
             padding-bottom: 10px;
             margin : 20px 0; 
+            text-align: center;
         }
         .card{
             display: grid;
@@ -136,6 +148,7 @@
     </style>
 </head>
 <body>
+    
     <div class="nav">
         <div class="logo">
             <img src="" alt="">
@@ -157,13 +170,13 @@
        <div class="hamburger">☰</div>
     </div>
 
-    <div class="menu">
+    <div class="menu" id="all">
         <h2>Our Menu</h2>
         <p>Explore our delicious food selection</p>
     </div>
     <div class="category">
             <ul>
-                <li><a href="">All</a></li>
+                <li><a href="#all">All</a></li>
                 <li><a href="#main-course">Main Courses</a></li>
                 <li><a href="#rice-noodle">Rice & Noodles</a></li>
                 <li><a href="#vegetable">Vegetables</a></li>
@@ -518,4 +531,16 @@
     </footer>
 
 </body>
+    <script>
+        const links = document.querySelectorAll(".category ul li a");
+
+        links.forEach(link => {
+            link.addEventListener("click", function() {
+                links.forEach(item => item.classList.remove("active"));
+                this.classList.add("active");
+            });
+        });
+    </script>
+
 </html>
+

@@ -1,5 +1,7 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,8 +9,9 @@
     <link rel="stylesheet" href="style/header.css">
     <link rel="stylesheet" href="style/profile_style.css">
     <link rel="stylesheet" href="style/favorite.css">
-    
+
 </head>
+
 <body>
     <div class="nav">
         <div class="logo">
@@ -18,8 +21,8 @@
 
         <div class="link" id="navLinks">
             <a class="page" href="HomePage.html">Home</a>
-            <a class="page"  href="menu.html">Menu</a>
-            <a class="page"  href="about.html">About Us</a>
+            <a class="page" href="menu.html">Menu</a>
+            <a class="page" href="about.html">About Us</a>
             <div class="search">
                 <input id="search" type="text" placeholder="Search">
                 <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
@@ -27,7 +30,7 @@
             <a class="book" href="Booking.html">Book room</a>
             <a class="page" href="profile.html">Profile</a>
         </div>
-       <div class="hamburger" id="hamburger">☰</div>
+      <div class="hamburger" id="hamburger">☰</div>
     </div>
     <script>
         const hamburger = document.getElementById("hamburger");
@@ -43,9 +46,9 @@
         <h1>My Favorites</h1>
         <p>This is my favorites.</p>
     </section>
-    <div class ="layout">
+    <div class="layout">
         <aside class="sidebar">
-    
+
             <div class="user-box">
                 <img src="assets/profile.jpg" class="avatar" alt="">
                 <h3>Vo Daly</h3>
@@ -53,40 +56,64 @@
             </div>
 
             <div class="side-nav">
-            <a href="profile.html">
-            My Profile
-            </a>
-            <a href="Booking.html">
-            My Bookings
-            </a>
-            <a  class="selected"  href="favorite.html">
-            Favorites
-            </a>
-            <a href="notifications.html">
-            Notifications
-            </a>
-            <a href="settings.html">
-            Settings
-            </a>
-            <button data-action="logout">
-            Log Out
-            </button>
+                <a href="profile.html">
+                    My Profile
+                </a>
+                <a href="Bookings.html">
+                    My Bookings
+                </a>
+                <a class="selected" href="favorite.html">
+                    Favorites
+                </a>
+                <a href="notifications.html">
+                    Notifications
+                </a>
+                <a href="settings.html">
+                    Settings
+                </a>
+                <button data-action="logout">
+                    Log Out
+                </button>
             </div>
         </aside>
-    
+
         <main class="favorites-content">
 
             <div class="filters">
                 <button>All</button>
-                <button>Dishes</button>
-                <button>Rooms</button>
             </div>
+            <div class="information">
 
-            <div class="favorites-grid">
-                
+                <div class="box">
+                    <img src="https://i.pinimg.com/736x/27/39/43/27394354350eddd1629a344cecf80950.jpg"
+                        alt="Picture of Room">
 
+                    <div class="status">
+                        <h4>Table1</h4>
+                        <h5>♥ Favorite</h5>
+                    </div>
 
+                    <p>Firstfloor - Middle seat - 4 seats</p>
 
+                    <button class="btn" onclick="window.location.href='book_confirmation.html'">
+                        Book Now
+                    </button>
+                </div>
+                <div class="box">
+                    <img src="https://i.pinimg.com/736x/27/39/43/27394354350eddd1629a344cecf80950.jpg"
+                        alt="Picture of Room">
+
+                    <div class="status">
+                        <h4>Table5</h4>
+                        <h5>♥ Favorite</h5>
+                    </div>
+
+                    <p>Firstfloor - Middle seat - 4 seats</p>
+
+                    <button class="btn" onclick="window.location.href='book_confirmation.html'">
+                        Book Now
+                    </button>
+                </div>
 
 
             </div>
@@ -94,4 +121,5 @@
         </main>
     </div>
 </body>
+
 </html>

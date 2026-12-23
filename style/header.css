@@ -44,8 +44,22 @@
             display: block;
             color: white;
             font-size: 20px ;
-        }
+        } 
+        .link.active {
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            gap: 20px;
 
+            position: absolute;
+            top: 100%;
+            right: 0;
+
+            width: 220px;
+            padding: 20px;
+            background: #A94460;
+            z-index: 1000;
+        }
         .page{
             text-decoration: none;
             color: white;
@@ -92,15 +106,11 @@
         @media(min-width: 769px){
             .link{
                 display: flex;
+                gap: 15px;
             }
             .hamburger{
                 display: none;
             }
+            
         }
         
-
-        @media(min-width: 768px){
-            .link{
-                gap: 15px;
-            }
-        }

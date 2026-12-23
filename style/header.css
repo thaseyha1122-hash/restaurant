@@ -112,3 +112,41 @@
             
         }
         
+        @media (max-width: 767px) {
+
+            .link.active {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                width: 250px;
+                padding: 20px;
+            }
+
+            /* Search at the top */
+            .link .search {
+                order: -1;
+                width: 100%;
+            }
+
+            /* Other menu links */
+            .link .page {
+                order: 0;
+            }
+
+            /* Book room at the bottom */
+            .link .book {
+                order: 1;
+                width: 100%;
+                text-align: center;
+                padding: 12px;
+                background: white;
+                color: #A94460;
+                border-radius: 10px;
+            }
+
+            /* Fix search input */
+            .search input {
+                width: 100%;
+                min-width: 0;
+            }
+        }

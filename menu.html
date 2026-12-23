@@ -6,6 +6,11 @@
     <title>Ruqua - Menu</title>
     <link rel="stylesheet" href="style/header.css">
     <link rel="stylesheet" href="style/footer.css">
+
+    <!-- khmer font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" rel="stylesheet">
    
     <style>
         
@@ -17,6 +22,7 @@
             padding: 10px;
            
         }
+
         /* Menu */
         .menu{
             font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
@@ -71,8 +77,8 @@
         }
         /* section design */
         
-        .food-section{
-            scroll-margin-top: 120px; /*add space 130px between above the section */
+        .card{
+            scroll-margin-top: 160px; /*add space 130px between above the category */
         }
         .food-section h2 {
             font-size: 25px;
@@ -95,7 +101,7 @@
             border-radius: 10px;
             padding: 10px;
         }
-
+        
         .box h4{
             font-size: 20px;
             font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -104,21 +110,26 @@
 
         .box img{
             width: 100%;
-            /* height: 200px; */
+            /* height: 300px; */
             object-fit: cover;
             box-shadow: 0 4px 20px rgba(255, 11, 11, 0.06);
             border-radius: 15px;
-            display: block;
         }
 
         .details{
             padding: 8px 5px 5px;
         }
-
+        .details h4{
+            font-family:"Noto Sans Khmer", sans-serif;    
+            /* khmer font apply for food title name */
+        }
         .details p{
             color: #241717;
-            font-size: 12px;
-            margin-bottom: 6px;
+            font-size: 13px;
+            margin-bottom: 0px;
+            font-family:"Noto Sans Khmer", sans-serif; 
+           
+
         }
 
         .details .price{
@@ -132,6 +143,7 @@
         @media (min-width: 800px){
             .card{
                 grid-template-columns: repeat(3, 1fr);
+                scroll-margin-top: 180px;
             }
             .category{
                 top:60px
@@ -148,7 +160,7 @@
     </style>
 </head>
 <body>
-    
+    <!-- image size 1024 x 1024 -->
     <div class="nav">
         <div class="logo">
             <img src="" alt="">
@@ -186,305 +198,50 @@
             </ul>
     </div>
     <div class="container">
-        <section class="food-section" id="main-course">
+        <section class="food-section">
             <h2>Main Course</h2>
-            <div class="card">
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
+            <div class="card" id="main-course">
+                <!-- display javascrip data -->
             </div>
             
         </section>
         <!-- food rice and noddle category -->
-        <section class="food-section" id="rice-noodle">
+        <section class="food-section" >
             <h2>Rice & Noodle</h2>
-            <div class="card">
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
+            <div class="card" id="rice-noodle">
+                <!-- show rice noodle data from javascript  -->
             </div>
         </section>
         <!-- Vigetable -->
-        <section class="food-section" id="vegetable">
+        <section class="food-section" >
             <h2>Vegetable</h2>
-            <div class="card">
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
+            <div class="card" id="vegetable">
             </div>
         </section>
         <!-- Soups -->
-        <section class="food-section" id="soup">
+        <section class="food-section" >
             <h2>Soups</h2>
-            <div class="card">
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
+            <div class="card" id="soup">
             </div>
         </section>
-        <section class="food-section" id="soup">
-            <h2>Soups</h2>
-            <div class="card">
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+
         <!-- seafood -->
-        <section class="food-section" id="sea-food">
+        <section class="food-section" >
             <h2>Sea Foods</h2>
-            <div class="card">
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
+            <div class="card" id="sea-food">
+                
             </div>
         </section>
-        <section class="food-section" id="dessert">
+        <!-- dessert -->
+        <section class="food-section">
             <h2>Desserts</h2>
-            <div class="card">
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
+            <div class="card"  id="dessert">
             </div>
         </section>
-        <section class="food-section" id="beverage">
+        <!-- beverage -->
+        <section class="food-section" >
             <h2>Beverage</h2>
-            <div class="card">
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
+            <div class="card" id="beverage">
             </div>
         </section>
     </div>
@@ -539,6 +296,6 @@
             });
         });
     </script>
-
+    <script src="JavaScript/menuData.js"></script>
 </html>
 

@@ -32,3 +32,198 @@
     color: #956575;
 }
 
+/* Hide Mobile Menu on Desktop */
+.mobile-account-menu {
+    display: none;
+}
+
+@media (max-width: 767px) {
+
+    /* Main Layout */
+    .layout {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Hide Desktop Navigation */
+    .side-nav {
+        display: none;
+    }
+
+    /* Profile Sidebar */
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    /* Profile Card */
+    .user-box {
+        width: 100%;
+        padding: 20px;
+        border-radius: 15px;
+        box-sizing: border-box;
+    }
+
+    .user-box .avatar {
+        width: 75px;
+        height: 75px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .user-box h3 {
+        font-size: 18px;
+    }
+
+    .user-box p {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Account Menu */
+    .mobile-account-menu {
+        display: block;
+        width: 100%;
+        background: #fff5f8;
+        border-radius: 20px;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .mobile-account-menu h3 {
+        font-size: 17px;
+        font-weight: 500;
+        color: #222;
+        margin: 0 0 18px;
+    }
+
+    /* Menu Items */
+    .mobile-menu-items {
+        display: flex;
+        justify-content: space-between;
+        gap: 6px;
+    }
+
+    .mobile-menu-items a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 7px;
+        flex: 1;
+        min-width: 0;
+        text-decoration: none;
+        color: #684957;
+    }
+
+    /* Icon Boxes */
+    .mobile-menu-items span {
+        width: 54px;
+        height: 54px;
+        background: #f4dbe4;
+        border-radius: 14px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #A94460;
+        font-size: 21px;
+    }
+
+    /* Menu Labels */
+    .mobile-menu-items p {
+        font-size: 12px;
+        margin: 0;
+        text-align: center;
+    }
+
+    /* Selected Alerts */
+    .mobile-menu-items a.selected span {
+        background: #A94460;
+        color: white;
+    }
+
+    .mobile-menu-items a.selected p {
+        color: #A94460;
+        font-weight: 600;
+    }
+
+    /* Notifications Content */
+    .notifications-content {
+        width: 100%;
+        min-width: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        box-sizing: border-box;
+    }
+
+    /* Notification Card */
+    .notification {
+        width: 100%;
+        padding: 18px 15px;
+        background: white;
+        border: 1px solid #f1dbe2;
+        border-radius: 15px;
+        box-sizing: border-box;
+        margin: 0;
+    }
+
+    /* Unread Notification */
+    .notification.unread {
+        background: #fff5f8;
+        border-left: 4px solid #A94460;
+    }
+
+    /* Notification Title */
+    .notification h2 {
+        font-size: 16px;
+        color: #A94460;
+        margin: 0 0 8px;
+    }
+
+    /* Notification Description */
+    .notification p {
+        font-size: 13px;
+        color: #555;
+        line-height: 1.5;
+        margin: 0 0 10px;
+    }
+
+    /* Notification Date */
+    .notification small {
+        display: block;
+        font-size: 11px;
+        color: #999;
+    }
+}
+
+/* Small Phones */
+@media (max-width: 380px) {
+
+    .mobile-account-menu {
+        padding: 12px 8px;
+    }
+
+    .mobile-menu-items span {
+        width: 43px;
+        height: 43px;
+        font-size: 18px;
+    }
+
+    .mobile-menu-items p {
+        font-size: 10px;
+    }
+
+    .notification {
+        padding: 15px 12px;
+    }
+
+    .notification h2 {
+        font-size: 15px;
+    }
+}

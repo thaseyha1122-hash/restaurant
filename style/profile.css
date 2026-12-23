@@ -52,3 +52,112 @@
     margin: 0;
     overflow-wrap: anywhere;
 }
+@media (max-width: 767px) {
+
+    /* Personal Information Card */
+    .information {
+        width: 100%;
+        background: #fff;
+        border: 1px solid #f1dbe2;
+        border-radius: 18px;
+        padding: 20px 16px;
+        box-sizing: border-box;
+        box-shadow: 0 3px 12px rgba(169, 68, 96, 0.06);
+    }
+
+    /* Information Header */
+    .info-header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 22px;
+    }
+
+    .info-header h2 {
+        font-size: 18px;
+        color: #A94460;
+        margin: 0 0 5px;
+    }
+
+    .info-header p {
+        font-size: 12px;
+        color: #956575;
+        margin: 0;
+    }
+
+    /* Edit Profile Button */
+    .edit-btn {
+        padding: 9px 12px;
+        background: #A94460;
+        color: white;
+        border: none;
+        border-radius: 9px;
+        font-size: 12px;
+        white-space: nowrap;
+        cursor: pointer;
+    }
+
+    /* Information Grid */
+    .info-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    /* Each Information Box */
+    .info-grid > div {
+        background: #fff5f8;
+        border: 1px solid #f6e3e9;
+        border-radius: 12px;
+        padding: 13px 10px;
+        min-width: 0;
+    }
+
+    /* Labels */
+    .info-grid label {
+        display: block;
+        font-size: 12px;
+        color: #A94460;
+        margin-bottom: 7px;
+    }
+
+    /* Information Values */
+    .info-grid p {
+        font-size: 14px;
+        font-weight: 500;
+        color: #333;
+        margin: 0;
+        overflow-wrap: anywhere;
+    }
+}
+
+/* Small Phones */
+@media (max-width: 380px) {
+
+    .information {
+        padding: 15px 12px;
+    }
+
+    .info-header h2 {
+        font-size: 16px;
+    }
+
+    .edit-btn {
+        font-size: 11px;
+        padding: 8px;
+    }
+
+    .info-grid {
+        gap: 8px;
+    }
+
+    .info-grid > div {
+        padding: 10px 8px;
+    }
+
+    .info-grid p {
+        font-size: 12px;
+    }
+}

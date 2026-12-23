@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,8 +9,9 @@
     <link rel="stylesheet" href="style/profile_style.css">
     <link rel="stylesheet" href="style/favorite.css">
     <link rel="stylesheet" href="style/bookings.css">
-    
+
 </head>
+
 <body>
     <div class="nav">
         <div class="logo">
@@ -19,8 +21,8 @@
 
         <div class="link">
             <a class="page" href="HomePage.html">Home</a>
-            <a class="page"  href="menu.html">Menu</a>
-            <a class="page"  href="about.html">About Us</a>
+            <a class="page" href="menu.html">Menu</a>
+            <a class="page" href="about.html">About Us</a>
             <div class="search">
                 <input id="search" type="text" placeholder="Search">
                 <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
@@ -28,7 +30,7 @@
             <a class="book" href="Booking.html">Book room</a>
             <a class="page" href="profile.html">Profile</a>
         </div>
-       <div class="hamburger">☰</div>
+        <div class="hamburger">☰</div>
     </div>
 
     <!-- Profile Banner -->
@@ -36,9 +38,9 @@
         <h1>My Booking</h1>
         <p>This is my booking.</p>
     </section>
-    <div class ="layout">
+    <div class="layout">
         <aside class="sidebar">
-    
+
             <div class="user-box">
                 <img src="assets/profile.jpg" class="avatar" alt="">
                 <h3>Vo Daly</h3>
@@ -46,26 +48,59 @@
             </div>
 
             <div class="side-nav">
-            <a href="profile.html">
-            My Profile
-            </a>
-            <a class="selected"  href="Bookings.html">
-            My Bookings
-            </a>
-            <a  href="favorite.html">
-            Favorites
-            </a>
-            <a href="notifications.html">
-            Notifications
-            </a>
-            <a href="settings.html">
-            Settings
-            </a>
-            <button data-action="logout">
-            Log Out
-            </button>
+                <a href="profile.html">
+                    My Profile
+                </a>
+                <a class="selected" href="Bookings.html">
+                    Bookings
+                </a>
+                <a href="favorite.html">
+                    Favorites
+                </a>
+                <a href="notifications.html">
+                    Notifications
+                </a>
+                <a href="settings.html">
+                    Settings
+                </a>
+                <button data-action="logout">
+                    Log Out
+                </button>
             </div>
         </aside>
+        <!-- Mobile Account Menu -->
+        <div class="mobile-account-menu">
+            <h3>Profile</h3>
+
+            <div class="mobile-menu-items">
+
+                <a href="profile.html">
+                    
+                    <p>My Profile</p>
+                </a>
+
+                <a class="selected" href="Bookings.html" aria-current="page">
+                    
+                    <p>Bookings</p>
+                </a>
+
+                <a href="favorite.html">
+                    
+                    <p>Favorites</p>
+                </a>
+
+                <a href="notifications.html">
+                    
+                    <p>Notifications</p>
+                </a>
+
+                <a href="settings.html">
+                    
+                    <p>Settings</p>
+                </a>
+
+            </div>
+        </div>
         <main class="favorites-content">
             <div class="filters">
                 <button>All</button>
@@ -73,70 +108,74 @@
                 <button>Cancel</button>
             </div>
             <div class="information">
-            <div class="box">
-                <img src="https://i.pinimg.com/736x/27/39/43/27394354350eddd1629a344cecf80950.jpg" alt="Picture of Room">
-                <div class="status">
-                    <h4>Table 01</h4>
-                    <h5>confirm</h5>
+                <div class="box">
+                    <img src="https://i.pinimg.com/736x/27/39/43/27394354350eddd1629a344cecf80950.jpg"
+                        alt="Picture of Room">
+                    <div class="status">
+                        <h4>Table 01</h4>
+                        <h5>confirm</h5>
+                    </div>
+                    <p>Firstfloor - Middle seat - 4 seats</p>
+                    <button class="btn">view detail</button>
                 </div>
-                <p>Firstfloor - Middle seat - 4 seats</p>
-                <button class="btn">view detail</button>
-            </div>
-            <div class="box">
-                <img src="https://i.pinimg.com/736x/27/39/43/27394354350eddd1629a344cecf80950.jpg" alt="Picture of Room">
-                <div class="status">
-                    <h4>Table 02</h4>
-                    <h5>cancell</h5>
+                <div class="box">
+                    <img src="https://i.pinimg.com/736x/27/39/43/27394354350eddd1629a344cecf80950.jpg"
+                        alt="Picture of Room">
+                    <div class="status">
+                        <h4>Table 02</h4>
+                        <h5>cancell</h5>
+                    </div>
+                    <p>Firstfloor - Middle seat - 4 seats</p>
+                    <button class="btn">view detail</button>
                 </div>
-                <p>Firstfloor - Middle seat - 4 seats</p>
-                <button class="btn">view detail</button>
-            </div>
-            <div class="box">
-                <img src="https://i.pinimg.com/736x/27/39/43/27394354350eddd1629a344cecf80950.jpg" alt="Picture of Room">
-                <div class="status">
-                    <h4>Table 03</h4>
-                    <h5>confirm</h5>
+                <div class="box">
+                    <img src="https://i.pinimg.com/736x/27/39/43/27394354350eddd1629a344cecf80950.jpg"
+                        alt="Picture of Room">
+                    <div class="status">
+                        <h4>Table 03</h4>
+                        <h5>confirm</h5>
+                    </div>
+                    <p>Firstfloor - Middle seat - 4 seats</p>
+                    <button class="btn">view detail</button>
                 </div>
-                <p>Firstfloor - Middle seat - 4 seats</p>
-                <button class="btn">view detail</button>
             </div>
-        </div>
         </main>
-        
-        
-  
-        
+
+
+
+
 
 
     </div>
     <script>
-    const buttons = document.querySelectorAll(".filters button");
-    const cards = document.querySelectorAll(".information .box");
+        const buttons = document.querySelectorAll(".filters button");
+        const cards = document.querySelectorAll(".information .box");
 
-    buttons.forEach(button => {
-        button.addEventListener("click", () => {
+        buttons.forEach(button => {
+            button.addEventListener("click", () => {
 
-            buttons.forEach(btn => btn.classList.remove("active"));
-            button.classList.add("active");
+                buttons.forEach(btn => btn.classList.remove("active"));
+                button.classList.add("active");
 
-            const filter = button.textContent.trim().toLowerCase();
+                const filter = button.textContent.trim().toLowerCase();
 
-            cards.forEach(card => {
-                const status = card.querySelector(".status h5")
-                                .textContent.trim().toLowerCase();
+                cards.forEach(card => {
+                    const status = card.querySelector(".status h5")
+                        .textContent.trim().toLowerCase();
 
-                if (filter === "all" ||
-                    (filter === "confirm" && status.startsWith("confirm")) ||
-                    (filter === "cancel" && status.startsWith("cancel"))) {
+                    if (filter === "all" ||
+                        (filter === "confirm" && status.startsWith("confirm")) ||
+                        (filter === "cancel" && status.startsWith("cancel"))) {
 
-                    card.style.display = "";
-                } else {
-                    card.style.display = "none";
-                }
+                        card.style.display = "";
+                    } else {
+                        card.style.display = "none";
+                    }
+                });
             });
         });
-    });
     </script>
 
 </body>
+
 </html>

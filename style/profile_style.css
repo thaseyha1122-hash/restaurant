@@ -1,4 +1,4 @@
-body{
+body {
     margin: 0;
     padding: 0;
 }
@@ -9,18 +9,16 @@ body{
 
 .hero {
     margin-top: 0;
-    background:
-        linear-gradient(
-            rgba(169, 68, 96, 0.8),
-            rgba(169, 68, 96, 0.8)
-        ),
-        url("../assets/pink-banner.jpeg");
-
+    background: linear-gradient(
+        rgba(169, 68, 96, 0.8),
+        rgba(169, 68, 96, 0.8)
+    ), url("../assets/pink-banner.jpeg");
     background-size: cover;
     background-position: center;
-    padding: 90px 25px;
+    padding: 40px 25px;
     color: white;
 }
+
 .hero h1 {
     font-size: 40px;
     margin-bottom: 10px;
@@ -30,22 +28,21 @@ body{
     font-size: 18px;
 }
 
-/* Main Layout */
+/* Layout */
 .layout {
     display: grid;
-    grid-template-columns: 260px minmax(0, 1fr);
-    gap: 30px;
-    padding: 30px;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 20px;
+    padding: 15px;
     align-items: start;
 }
 
-/* Left Sidebar */
 .sidebar {
     width: 100%;
     min-width: 0;
 }
 
-/* Profile Card */
+/* Profile */
 .user-box {
     width: 100%;
     padding: 15px 10px;
@@ -63,16 +60,17 @@ body{
     border-radius: 50%;
     object-fit: cover;
     border: 3px solid white;
+    margin-bottom: 3px;
 }
 
 .user-box h3 {
     font-size: 17px;
-    margin: 8px 0 4px;
+    margin: 2px 0;
 }
 
 .user-box p {
     font-size: 13px;
-    margin: 0;
+    margin: 2px 0;
     color: #A94460;
 }
 
@@ -115,9 +113,9 @@ body{
     color: #A94460;
 }
 
-
-
-.info-header h2 {
+/* Information */
+.info-header h2,
+.history-header h2 {
     font-size: 25px;
     margin: 0 0 8px;
     color: #301820;
@@ -128,16 +126,9 @@ body{
     margin: 0;
 }
 
-
-
-
 .edit-btn:hover {
     background: #FCE4EC;
 }
-
-
-
-
 
 /* Booking History */
 .booking-history {
@@ -150,11 +141,6 @@ body{
     align-items: center;
     gap: 15px;
     margin-bottom: 20px;
-}
-
-.history-header h2 {
-    font-size: 25px;
-    margin: 0 0 5px;
 }
 
 .history-header p {
@@ -173,4 +159,3 @@ body{
     border-radius: 15px;
     padding: 25px;
 }
-

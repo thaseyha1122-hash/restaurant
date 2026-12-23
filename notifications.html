@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link rel="stylesheet" href="style/profile_style.css">
     <link rel="stylesheet" href="style/notifications.css">
 </head>
+
 <body>
     <div class="nav">
         <div class="logo">
@@ -17,8 +19,8 @@
 
         <div class="link" id="navLinks">
             <a class="page" href="HomePage.html">Home</a>
-            <a class="page"  href="menu.html">Menu</a>
-            <a class="page"  href="about.html">About Us</a>
+            <a class="page" href="menu.html">Menu</a>
+            <a class="page" href="about.html">About Us</a>
             <div class="search">
                 <input id="search" type="text" placeholder="Search">
                 <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
@@ -39,11 +41,11 @@
     <!-- Profile Banner -->
     <section class="hero">
         <h1>Notifications</h1>
-        <p>Your account updates.</p>
+        <p>My account updates.</p>
     </section>
-    <div class ="layout">
+    <div class="layout">
         <aside class="sidebar">
-    
+
             <div class="user-box">
                 <img src="assets/profile.jpg" class="avatar" alt="">
                 <h3>Vo Daly</h3>
@@ -51,42 +53,76 @@
             </div>
 
             <div class="side-nav">
-            <a href="profile.html">
-            My Profile
-            </a>
-            <a href="Bookings.html">
-            My Bookings
-            </a>
-            <a href="favorite.html">
-            Favorites
-            </a>
-            <a  class="selected" href="notifications.html">
-            Notifications
-            </a>
-            <a href="settings.html">
-            Settings
-            </a>
-            <button data-action="logout">
-            Log Out
-            </button>
+                <a href="profile.html">
+                    My Profile
+                </a>
+                <a href="Bookings.html">
+                    Bookings
+                </a>
+                <a href="favorite.html">
+                    Favorites
+                </a>
+                <a class="selected" href="notifications.html">
+                    Notifications
+                </a>
+                <a href="settings.html">
+                    Settings
+                </a>
+                <button data-action="logout">
+                    Log Out
+                </button>
             </div>
         </aside>
-    
+        <!-- Mobile Account Menu -->
+        <div class="mobile-account-menu">
+            <h3>Profile</h3>
+
+            <div class="mobile-menu-items">
+
+                <a href="profile.html">
+                   
+                    <p>My Profile</p>
+                </a>
+
+                <a href="Bookings.html">
+                   
+                    <p>Bookings</p>
+                </a>
+
+                <a href="favorite.html">
+                  
+                    <p>Favorites</p>
+                </a>
+
+                <a class="selected" href="notifications.html" aria-current="page">
+                 
+                    <p>Notifications</p>
+                </a>
+
+                <a href="settings.html">
+                  
+                    <p>Settings</p>
+                </a>
+
+            </div>
+        </div>
         <main class="notifications-content">
 
-        <div class="notification unread">
-            <h2>Booking Confirmed</h2>
-            <p>Your booking is confirmed.</p>
-            <small>Dec 21, 2026</small>
-        </div>
+            <div class="notification unread">
+                <h2>Booking Confirmed</h2>
+                <p>Your booking is confirmed.</p>
+                <small>Dec 21, 2026</small>
+            </div>
 
-        <div class="notification">
-            <h2>Welcome to Ruqua</h2>
-            <p>Explore our popular menu and rooms.</p>
-            <small>Dec 18, 2026</small>
+            <div class="notification">
+                <h2>Welcome to Ruqua</h2>
+                <p>Explore our popular menu and rooms.</p>
+                <small>Dec 18, 2026</small>
+            </div>
         </main>
 
     </div>
 
 </body>
+
 </html>

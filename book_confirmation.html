@@ -18,7 +18,7 @@
             <p class="name">Ruqua</p>
         </div>
 
-        <div class="link">
+        <div class="link" id="navLinks">
             <a class="page" href="HomePage.html">Home</a>
             <a class="page"  href="menu.html">Menu</a>
             <a class="page"  href="about.html">About Us</a>
@@ -26,266 +26,64 @@
                 <input id="search" type="text" placeholder="Search">
                 <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
             </div>
+            <a class="book" href="Booking.html">Book room</a>
             <a class="page" href="profile.html">Profile</a>
         </div>
-       <div class="hamburger">☰</div>
+       <div class="hamburger" id="hamburger">☰</div>
     </div>
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const navLinks = document.getElementById("navLinks");
+
+        hamburger.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+        });
+    </script>
 
     <div class="container">
 
         
         <div class="wrapper">
             <button class="back-btn" onclick="history.back()">← Back</button>
-            <h2>Real-time table & room booking</h2>
-            <p>Select an available dining table or room, attach your pre-ordered dishes, and secure with a 30% deposit.</p>
+            <h2>Booking Information</h2>
+            <p>Please fill in the required Information to secure your dining space at <span>Ruqua</span></p>
         </div>
 
-        
-        <div class="mid"> 
-            <div class="box">
-        
-                <div class="choose">
-                    <div class="date">
-                        <p>Reservation date</p>
-                        <label for="date"></label> 
-                        <input type="date" name="date" id="date" required>
-                    </div>
-                    <div class="time">
-                        <p>Seating time</p>
-                        <label for="time"></label>
-                        <input type="time" name="time" id="time" required>
-                    </div>
-                    <div class="size">
-                        <p>Party size (Guests)</p>
-                        <label for="size"></label>
-                        <input type="number" name="size" id="size" min="1" max="10" placeholder="Select">
-                    </div>
-                </div>
+    
+        <div class="choose">
+
+            <div class="name">
+                <p>Customer Name</p>
+                <label for="name"></label>
+                <input type="text" name="name" id="name" placeholder="Please Enter Your Name">
             </div>
 
-                
-            <div class="box">
-
-                <div class="list">
-                    <p>Bay Sach Chrouk</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Kuy Teav Sach Kor</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Nom Banh Chok</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Lort Cha</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Borbor Sach Moan</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Amok Trey</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Lok Lak</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Samlor Korko</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Samlor Machu Kreung</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Kari Sach Moan</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Cha Kroeung Sach Moan</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Kdam Chaa Mrich Kampot</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Prahok Ktiss</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Pleah Sach Ko</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Num Pang Pate</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Ang Dtray-Meuk</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Num Kachay</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Banh Chiao</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Num Ansom Chek</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
-                <div class="list">
-                    <p>Sankhya Lapov</p>
-                    <p>$10</p>
-                    <button>Add</button>
-                </div>
+            <div class="phone">
+                <p>Phone Number</p>
+                <label for="phone"></label>
+                <input type="phone" name="phone" id="phone" placeholder="Please Enter Your Phone Number">
             </div>
 
-
-
-        </div> 
-                
-
-        <div class="box">
-            <h4>Booking & 30% pre-payment summary</h4>
-            <p>Review your selected seat and attached pre-ordered dishes.</p>
-            <hr>
-            <div class="confirm">
-                <div class="con">
-                    <p>selected seat </p>
-                    <h5>Table 04 - Window seat</h5>
-                </div>
-                <div class="con">
-                    <p>Reservation time </p>
-                    <h5>Dec 17, 2026 - 5:30 PM</h5>
-                </div>
-                <div class="con">
-                    <p>Party size </p>
-                    <h5>5 Guests</h5>
-                </div>
+            <div class="date">
+                <p>Reservation date</p>
+                <label for="date"></label> 
+                <input type="date" name="date" id="date" required>
             </div>
 
-            <div class="detail">
-                <div class="con">
-                    <h4>Pre-Ordered Food & Drinks</h4>
-                    <h6>+ add more</h6>
-                </div>
-                <hr>
-                <div class="orders">
-                    <div class="order">
-                        <p>Bay Sach Chrouk</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Kuy Teav Sach Kor</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Nom Banh Chok</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Coke</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>2$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Kuy Teav Sach Kor</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Nom Banh Chok</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>10$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="order">
-                        <p>Coke</p>
-                        <div class="o-detail">
-                            <p>-</p>
-                            <p>1</p>
-                            <p>+</p>
-                            <p>2$</p>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="con">
-                        <p>Total pre-order amount</p>
-                        <h6>11.5$</h6>
-                    </div>
-                    <div class="t-detail">
-                        <h3>30% deposit due now</h3>
-                        <p>Pay now to secure your space & kitchen prep</p>
-                        <h6>3.45$</h6>
-                    </div>
-                    <div class="con">
-                        <p>Remaining 70% (Pays at the restaurant)</p>
-                        <h6>8.05$</h6>
-                    </div>
-                </div>
+            <div class="time">
+                <p>Reservation time</p>
+                <label for="time"></label>
+                <input type="time" name="time" id="time" required>
             </div>
 
-            <button class="btn">Confirm & pay 30% deposit</button>
+            <div class="size">
+                <p>Party size (Guests)</p>
+                <label for="size"></label>
+                <input type="number" name="size" id="size" placeholder="Amount of Your Guests">
+            </div>
+
+            <button class="btn">Confirm</button>
+
         </div>
 
 
@@ -334,13 +132,97 @@
 
     <script>
         const bookButtons = document.querySelectorAll('.btn');
+        const nameInput = document.getElementById('name');
+        const phoneInput = document.getElementById('phone');
+        const dateInput = document.getElementById('date');
+        const timeInput = document.getElementById('time');
+        const sizeInput = document.getElementById('size');
+
+        const fields = [nameInput, phoneInput, dateInput, timeInput, sizeInput];
+
+        // Helper to trigger the shake animation
+        function triggerShake(input) {
+            input.classList.remove('input-error');
+            void input.offsetWidth; // Restarts animation on repeated clicks
+            input.classList.add('input-error');
+        }
+
+        // Remove red border when the user fixes the input
+        fields.forEach(input => {
+            input.addEventListener('input', () => {
+                if (input === sizeInput) {
+                    if (parseInt(input.value) >= 1) {
+                        input.classList.remove('input-error');
+                    }
+                } else if (input.value.trim()) {
+                    input.classList.remove('input-error');
+                }
+            });
+        });
 
         bookButtons.forEach(button => {
-            button.addEventListener('click', () => {
+            button.addEventListener('click', (e) => {
+                e.preventDefault();
+
+                let hasError = false;
+
+                // 1. Check all fields for empty values
+                fields.forEach(input => {
+                    if (!input.value.trim()) {
+                        hasError = true;
+                        triggerShake(input);
+                    }
+                });
+
+                // 2. Check if party size is smaller than 1
+                const partySize = parseInt(sizeInput.value);
+                if (isNaN(partySize) || partySize < 1) {
+                    hasError = true;
+                    triggerShake(sizeInput);
+                }
+
+                if (hasError) return;
+
+                const bookingData = {
+                    name: nameInput.value.trim(),
+                    phone: phoneInput.value.trim(),
+                    date: dateInput.value,
+                    time: timeInput.value,
+                    size: partySize
+                };
+
+                // Generate daily sequential receipt number starting from 001
+                const now = new Date();
+                const year = now.getFullYear();
+                const month = String(now.getMonth() + 1).padStart(2, '0');
+                const day = String(now.getDate()).padStart(2, '0');
+                const todayKey = `${year}${month}${day}`;
+
+                const savedDate = localStorage.getItem('receiptDate');
+                let count = parseInt(localStorage.getItem('receiptCount')) || 0;
+
+                if (savedDate === todayKey) {
+                    count += 1;
+                } else {
+                    count = 1;
+                    localStorage.setItem('receiptDate', todayKey);
+                }
+
+                localStorage.setItem('receiptCount', count);
+
+                const sequence = String(count).padStart(3, '0');
+                bookingData.receiptNo = `#RQ-${todayKey}-${sequence}`;
+
+                localStorage.setItem('bookingInfo', JSON.stringify(bookingData));
                 window.location.href = 'book_confirmed.html';
             });
         });
     </script>
+
+
+
+
+
 
 
 </body>

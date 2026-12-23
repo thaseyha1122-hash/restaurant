@@ -11,130 +11,122 @@
 </head>
 <body>
 
-    <div class="nav">
+   <div class="nav">
         <div class="logo">
             <img src="" alt="">
             <p class="name">Ruqua</p>
         </div>
 
-        <div class="link">
+        <div class="link" id="navLinks">
             <a class="page" href="HomePage.html">Home</a>
-            <a class="page" href="menu.html">Menu</a>
-            <a class="page" href="about.html">About Us</a>
+            <a class="page"  href="menu.html">Menu</a>
+            <a class="page"  href="about.html">About Us</a>
             <div class="search">
                 <input id="search" type="text" placeholder="Search">
                 <img width="20px" src="https://img.icons8.com/?size=100&id=59878&format=png&color=737373" alt="">
             </div>
+            <a class="book" href="Booking.html">Book room</a>
             <a class="page" href="profile.html">Profile</a>
         </div>
-        <div class="hamburger">☰</div>
+       <div class="hamburger" id="hamburger">☰</div>
     </div>
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const navLinks = document.getElementById("navLinks");
+
+        hamburger.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+        });
+    </script>
 
     <div class="container">
-
-        <div class="box">
             <div class="receipt-header">
-                <h3>Ruqua Restaurant</h3>
-                <h4>Booking & 30% Pre-Payment Receipt</h4>
-                <p>Phnom Penh, Cambodia • (+855) 123 456 789</p>
+            <h3>Ruqua Restaurant</h3>
+            <h4>Booking Confirmation Receipt</h4>
+            <p>Phnom Penh, Cambodia • (+855) 123 456 789</p>
             </div>
             <hr>
 
             <div class="confirm">
                 <div class="con">
                     <p>Receipt No.</p>
-                    <h5>#RQ-20261223</h5>
+                    <h5 id="receipt-no">-</h5>
                 </div>
                 <div class="con">
                     <p>Issued Date</p>
-                    <h5>Dec 23, 2026 - 01:21 AM</h5>
+                    <h5 id="issued-date">-</h5>
                 </div>
                 <div class="con">
-                    <p>Selected Seat</p>
-                    <h5>Table 04 - Window seat</h5>
+                    <p>Customer Name</p>
+                    <h5 id="display-name">-</h5>
                 </div>
                 <div class="con">
-                    <p>Reservation Time</p>
-                    <h5>Dec 17, 2026 - 5:30 PM</h5>
+                    <p>Phone Number</p>
+                    <h5 id="display-phone">-</h5>
+                </div>
+                <div class="con">
+                    <p>Table/Room No.</p>
+                    <h5 id="display-table-no">-</h5>
+                </div>
+                <div class="con">
+                    <p>Table/Room details</p>
+                    <h5 id="display-table-details">-</h5>
+                </div>
+                <div class="con">
+                    <p>Reservation Date & Time</p>
+                    <h5 id="display-datetime">-</h5>
                 </div>
                 <div class="con">
                     <p>Party Size</p>
-                    <h5>5 Guests</h5>
+                    <h5 id="display-size">-</h5>
                 </div>
             </div>
 
-            <div class="detail">
-                <hr>
-                <h4>Pre-Ordered Food & Drinks</h4>
-                <hr>
+            <hr>
+            <p class="receipt-footer">Thank you for dining with Ruqua! Please show this receipt upon arrival.</p>
 
-                <div class="order-head">
-                    <p>Item</p>
-                    <p>Qty</p>
-                    <p>Amount</p>
-                </div>
-                <hr class="solid">
+        
 
-                <div class="orders">
-                    <div class="order">
-                        <p>Bay Sach Chrouk</p>
-                        <p>1</p>
-                        <p>$10.00</p>
-                    </div>
-                    <hr class="solid">
-                    <div class="order">
-                        <p>Kuy Teav Sach Kor</p>
-                        <p>1</p>
-                        <p>$10.00</p>
-                    </div>
-                    <hr class="solid">
-                    <div class="order">
-                        <p>Nom Banh Chok</p>
-                        <p>1</p>
-                        <p>$10.00</p>
-                    </div>
-                    <hr class="solid">
-                    <div class="order">
-                        <p>Bay Sach Chrouk</p>
-                        <p>1</p>
-                        <p>$10.00</p>
-                    </div>
-                    <hr class="solid">
-                    <div class="order">
-                        <p>Kuy Teav Sach Kor</p>
-                        <p>1</p>
-                        <p>$10.00</p>
-                    </div>
-                    <hr class="solid">
-                    <div class="order">
-                        <p>Nom Banh Chok</p>
-                        <p>1</p>
-                        <p>$10.00</p>
-                    </div>
-                </div>
-
-                <hr>
-
-                <div class="totals">
-                    <div class="con">
-                        <p>Total Pre-Order Amount</p>
-                        <h5>$60.00</h5>
-                    </div>
-                    <div class="con total-highlight">
-                        <p>30% Pre-Payment Due</p>
-                        <h5>$18.00</h5>
-                    </div>
-                    <div class="con">
-                        <p>Remaining Balance (Pay at Restaurant)</p>
-                        <h5>$42.00</h5>
-                    </div>
-                </div>
-
-                <hr>
-                <p class="receipt-footer">Thank you for dining with Ruqua! Please show this receipt upon arrival.</p>
-            </div>
-        </div>
     </div>
+
+
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const tableNo = localStorage.getItem('tableNo') || '-';
+            const tableDetails = localStorage.getItem('tableDetails') || '-';
+            const bookingInfo = JSON.parse(localStorage.getItem('bookingInfo')) || {};
+
+            // Format reservation date and time
+            let formattedDateTime = '-';
+            if (bookingInfo.date && bookingInfo.time) {
+            const dateObj = new Date(`${bookingInfo.date}T${bookingInfo.time}`);
+            const datePart = dateObj.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+            const timePart = dateObj.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+            formattedDateTime = `${datePart} - ${timePart}`;
+            }
+
+            // Current issued date/time
+            const now = new Date();
+            const issuedDate = now.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) + ' - ' +
+                            now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+
+            // Helper function so a missing ID never crashes the script
+            const setText = (id, value) => {
+            const el = document.getElementById(id);
+            if (el) el.textContent = value;
+            };
+
+            setText('receipt-no', bookingInfo.receiptNo || '#RQ-000000-001');
+            setText('issued-date', issuedDate);
+            setText('display-name', bookingInfo.name || '-');
+            setText('display-phone', bookingInfo.phone || '-');
+            setText('display-table-no', tableNo);
+            setText('display-table-details', tableDetails);
+            setText('display-datetime', formattedDateTime);
+            setText('display-size', bookingInfo.size ? `${bookingInfo.size} Guests` : '-');
+        });
+    </script>
+
 
 
     <footer>

@@ -19,7 +19,7 @@
             <p class="name">Ruqua</p>
         </div>
 
-        <div class="link">
+        <div class="link" id="navLinks">
             <a class="page" href="HomePage.html">Home</a>
             <a class="page" href="menu.html">Menu</a>
             <a class="page" href="about.html">About Us</a>
@@ -32,6 +32,14 @@
         </div>
         <div class="hamburger">☰</div>
     </div>
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const navLinks = document.getElementById("navLinks");
+
+        hamburger.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+        });
+    </script>
 
     <!-- Profile Banner -->
     <section class="hero">

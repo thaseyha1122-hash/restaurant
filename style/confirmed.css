@@ -7,19 +7,16 @@ body {
     margin: 0;
 }
 
+/* Main Receipt Card (Centered between Nav & Footer) */
 .container {
-    display: flex;
-    justify-content: center;
-    padding: 30px 16px;
-    width: 100%;
-}
-
-.box {
     background-color: #ffffff;
-    width: 100%;
-    max-width: 460px;
-    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
     padding: 26px 24px;
+    border-radius: 12px;
+    max-width: 460px;
+    width: calc(100% - 32px);
+    margin: 40px auto;
     box-shadow: 0 4px 16px rgba(169, 68, 96, 0.08);
 }
 
@@ -49,24 +46,30 @@ body {
     margin: 0;
 }
 
-/* Dashed Receipt Dividers */
-.box hr {
+.container hr {
     border: none;
     border-top: 1px dashed #cccccc;
     margin: 12px 0;
+    width: 100%;
 }
 
-.box hr.solid {
+.container hr.solid {
     border-top: 1px solid #eeeeee;
     margin: 8px 0;
+}
+
+/* Receipt Detail Rows (Fixed: targeted .con instead of .container) */
+.confirm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 .con {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 7px;
+    align-items: flex-start;
+    gap: 16px;
 }
 
 .con p,
@@ -78,95 +81,13 @@ body {
 .con p {
     font-size: 13px;
     color: #555555;
+    white-space: nowrap;
 }
 
 .con h5 {
     font-size: 13px;
     color: #1a1a1a;
     text-align: right;
-}
-
-.detail {
-    margin-top: 16px;
-}
-
-.detail h4 {
-    text-align: center;
-    margin: 0 0 10px 0;
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    color: #1a1a1a;
-}
-
-/* Column Header & Order Rows */
-.order-head,
-.order {
-    display: grid;
-    grid-template-columns: 1fr 45px 65px;
-    align-items: center;
-    gap: 8px;
-    padding: 4px 0;
-}
-
-.order-head p {
-    margin: 0;
-    font-size: 11px;
-    font-weight: bold;
-    text-transform: uppercase;
-    color: #888888;
-}
-
-.order p {
-    margin: 0;
-    font-size: 13px;
-}
-
-.order-head p:nth-child(2),
-.order p:nth-child(2) {
-    text-align: center;
-}
-
-.order-head p:nth-child(3),
-.order p:nth-child(3) {
-    text-align: right;
-}
-
-.order p:nth-child(1) {
-    font-weight: 500;
-    color: #222222;
-}
-
-.order p:nth-child(2) {
-    color: #555555;
-}
-
-.order p:nth-child(3) {
-    font-weight: 600;
-    color: #1a1a1a;
-}
-
-/* Totals Section */
-.totals {
-    margin-top: 8px;
-}
-
-.total-highlight {
-    background-color: #fdf4f7;
-    border: 1px dashed #e5b8c6;
-    border-radius: 8px;
-    padding: 10px 12px;
-    margin: 10px 0;
-}
-
-.total-highlight p {
-    font-weight: bold;
-    color: #A94460;
-}
-
-.total-highlight h5 {
-    font-size: 15px;
-    color: #A94460;
 }
 
 .receipt-footer {
@@ -191,10 +112,4 @@ body {
 
 .btn:hover {
     background-color: #0f2315;
-}
-
-@media (max-width: 480px) {
-    .box {
-        padding: 20px 16px;
-    }
 }

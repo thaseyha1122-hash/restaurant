@@ -1,0 +1,106 @@
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* Navbar */
+        .logo{
+            display: flex;
+        }
+
+        .name{
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .nav{
+            padding: 10px 30px 10px 30px;
+            background:#A94460;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            position: sticky;  /* Feeze on the top 0 when user scoll down*/
+            top: 0;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .link{
+            color: white;
+            display: none;
+            gap: 30px;
+            align-items: center;
+            /* hide all button link by  responsive */
+            /* display: none; */
+        }
+        .hamburger{
+            display: block;
+            color: white;
+            font-size: 20px ;
+        }
+
+        .page{
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .page:hover{
+            font-size: larger;
+        }
+
+        .link .book{
+            padding: 10px 15px;
+            border-radius: 10px;
+            background: white;
+            color: rgba(0, 0, 0, 0.688);
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .book:hover{
+            font-size: medium;
+            background: #ebcdd6;
+        }
+
+        .search{
+            border-radius: 10px;
+            padding: 10px;
+            background-color: #f9f3f5;
+            color: rgb(172, 170, 170);
+            width: 200px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        #search{
+            border: none;
+            background-color: #f9f3f5;
+            outline: none;
+        }
+
+        
+
+        @media(min-width: 769px){
+            .link{
+                display: flex;
+            }
+            .hamburger{
+                display: none;
+            }
+        }
+        
+
+        @media(min-width: 768px){
+            .link{
+                gap: 15px;
+            }
+        }

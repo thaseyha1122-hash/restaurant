@@ -219,10 +219,10 @@ seaFood.forEach(food => {
 //desserts
 const dessert = [
     {
-        name : "លត",
+        name : "នំកង",
         description : "ឈ្ងុយឆ្ងាញ់។",
         price : 1.00,
-        image :""
+        image :"https://i.pinimg.com/1200x/96/79/f4/9679f43873054dc5bfc1caab11f9b421.jpg"
     },
     {
         name : "នំផ្លែអាយ",

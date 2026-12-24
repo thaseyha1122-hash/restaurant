@@ -320,26 +320,6 @@ body {
         font-size: 14px;
         overflow-wrap: anywhere;
     }
-}
-
-/* Small Phones */
-@media (max-width: 380px) {
-
-    .mobile-account-menu {
-        padding: 12px 8px;
-    }
-
-    .mobile-menu-items span {
-        width: 43px;
-        height: 43px;
-        font-size: 18px;
-    }
-
-    .mobile-menu-items p {
-        font-size: 10px;
-    }
-}
-@media (max-width: 767px) {
 
     /* Selected Page */
     .mobile-menu-items a.selected span {

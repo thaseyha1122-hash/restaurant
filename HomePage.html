@@ -82,7 +82,7 @@
 
         .card{
             gap: 15px;
-            margin: 0 20px;
+            /* margin: 0 20px; */
             overflow-x: scroll;
             scrollbar-width: none;
             display: flex; 
@@ -131,8 +131,93 @@
             margin-bottom: 0;
         }
 
+        /*tab & room*/
+        .box-tabroom {
+            background-color: white;
+            border: 1px solid white;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            border-radius: 10px;
+            padding: 10px;
+            /* display: flex; */
+            flex-direction: column;
+            min-width: 300px;
+        }
+        .box-tabroom img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .box-tabroom p {
+            margin: 0;
+            padding: 0 6px 14px 6px;
+            font-size: 13px;
+            line-height: 1.4;
+            color: rgb(153, 144, 144);
+        }
+
+        .status {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: 6px;
+            padding: 10px 6px 4px 6px;
+        }
+
+        .status h4,
+        .status h5 {
+            margin: 0;
+        }
+
+        .status h4 {
+            color: #87364E;
+            font-size: 15px;
+        }
+
+        .status h5 {
+            font-size: 12px;
+            color: #15803d;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 11px 14px;
+            margin-top: auto;
+            background-color: #7D2E46;
+            color: #FFFFFF;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        .btn:hover {
+            background-color: #632236;
+            transform: translateY(-1px);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn:disabled {
+            background-color: #E2E8F0;
+            color: #94A3B8;
+            cursor: not-allowed;
+            transform: none;
+        }
+
         /* media */
         @media(max-width: 767px){
+            .card{
+                padding: 0;
+            }
+            
             .slogen{
                 font-size: 30px;
             }
@@ -145,6 +230,9 @@
                 padding-top: 50px;
             }
             
+            .menu-header{
+                padding: 20px 15px;
+            }
         }
 
         /* media
@@ -204,6 +292,7 @@
         </div>
 
     </div>
+
     <div class="popular-menu">
         <div class="menu-header">
             <p class="menu-text">Popular Menu</p>
@@ -212,78 +301,128 @@
 
         <div class="container">
             <div class="card">
-
-                <div class="box">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrSlxokfH2rPpwRpej-BWehCQFLlILhUInzEa7CgVfFJQUd3unzHApEC8_&s=10" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
+                <section class="food-section">
+                    <div class="card" id="main-course">
+                        <!-- display javascrip data -->
                     </div>
-                </div>
-
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
+                    
+                </section>
+                <!-- food rice and noddle category -->
+                <section class="food-section" >
+                    <div class="card" id="rice-noodle">
+                        <!-- show rice noodle data from javascript  -->
                     </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
-                <div class="box">
-                    <img src="https://i.pinimg.com/1200x/29/bd/e6/29bde632d270134117e240a2c7a83e60.jpg" alt="Pizza">
-                    <div class="details">
-                        <h4>Pizza</h4>
-                        <p>Crispy golden chicken seasoned with special spices.</p>
-                        <p class="price">10.00$</p>
-                    </div>
-                </div>
+                </section>
             </div>
         </div>
     </div>
 
 
     <div class="popular-menu">
-        <p class="menu-text">Popular Menu</p>
+        <div class="menu-header">
+            <p class="menu-text">Table & Room</p>
+            <a href="Booking.html"><button class="view-all" >View All</button></a>
+        </div>
 
         <div class="container">
             <div class="card">
+                
+                <!-- <div class="mid"> -->
 
+                    
+                    <div class="box-tabroom">
+                        <img src="https://i.pinimg.com/1200x/fb/3c/10/fb3c1034ea9dcc3fc49212269fc43dea.jpg" alt="Picture of Table">
+                        <div class="status">
+                            <h4>Table 01</h4>
+                            <h5>Available</h5>
+                        </div>
+                        <p>GroundFloor - Window seat - 4 seats</p>
+                        <button class="btn">Book</button>
+                    </div>
+
+
+                    <div class="box-tabroom">
+                        <img src="https://i.pinimg.com/1200x/fb/3c/10/fb3c1034ea9dcc3fc49212269fc43dea.jpg" alt="Picture of Table">
+                        <div class="status">
+                            <h4>Table 02</h4>
+                            <h5>Available</h5>
+                        </div>
+                        <p>GroundFloor - Window seat - 4 seats</p>
+                        <button class="btn">Book</button>
+                    </div>
+
+
+                    <div class="box-tabroom">
+                        <img src="https://i.pinimg.com/1200x/fb/3c/10/fb3c1034ea9dcc3fc49212269fc43dea.jpg" alt="Picture of Table">
+                        <div class="status">
+                            <h4>Table 03</h4>
+                            <h5>Available</h5>
+                        </div>
+                        <p>GroundFloor - Window seat - 4 seats</p>
+                        <button class="btn">Book</button>
+                    </div>
+
+
+                    <div class="box-tabroom">
+                        <img src="https://i.pinimg.com/1200x/fb/3c/10/fb3c1034ea9dcc3fc49212269fc43dea.jpg" alt="Picture of Table">
+                        <div class="status">
+                            <h4>Table 04</h4>
+                            <h5>Available</h5>
+                        </div>
+                        <p>GroundFloor - Middle seat - 4 seats</p>
+                        <button class="btn">Book</button>
+                    </div>
+
+                    <div class="box-tabroom">
+                        <img src="https://i.pinimg.com/736x/27/39/43/27394354350eddd1629a344cecf80950.jpg" alt="Picture of Room">
+                        <div class="status">
+                            <h4>Room 01</h4>
+                            <h5>Available</h5>
+                        </div>
+                        <p>Groundfloor - Up to 12 seats</p>
+                        <button class="btn">Book</button>
+                    </div>
+
+
+                    <div class="box-tabroom">
+                        <img src="https://i.pinimg.com/736x/27/39/43/27394354350eddd1629a344cecf80950.jpg" alt="Picture of Room">
+                        <div class="status">
+                            <h4>Room 02</h4>
+                            <h5>Available</h5>
+                        </div>
+                        <p>Groundfloor - Up to 12 seats</p>
+                        <button class="btn">Book</button>
+                    </div>
+
+                    <div class="box-tabroom">
+                        <img src="https://i.pinimg.com/736x/27/39/43/27394354350eddd1629a344cecf80950.jpg" alt="Picture of Room">
+                        <div class="status">
+                            <h4>Room 03</h4>
+                            <h5>Available</h5>
+                        </div>
+                        <p>Groundfloor - Up to 12 seats</p>
+                        <button class="btn">Book</button>
+                    </div>
+
+
+                    <div class="box-tabroom">
+                        <img src="https://i.pinimg.com/736x/27/39/43/27394354350eddd1629a344cecf80950.jpg" alt="Picture of Room">
+                        <div class="status">
+                            <h4>Room 04</h4>
+                            <h5>Available</h5>
+                        </div>
+                        <p>FirstFloor - Up to 12 seats</p>
+                        <button class="btn">Book</button>
+                    </div>
+
+    
+                <!-- </div> -->
+                
             </div>
         </div>
     </div>
+
+    
 
     <footer>
         <div class="footer-container">
@@ -291,7 +430,7 @@
                 <h2>Ruqua</h2>
                 <p>Fresh food, great taste, and happy moments in every meal.</p>
                 <div class="icon">
-                    <a class="page" href="https://t.me/MURUCambodia"><img src="assets/telegram.png" alt="telegram"></a>
+                    <a class="page" aria-current="page" href="https://t.me/MURUCambodia"><img src="assets/telegram.png" alt="telegram"></a>
                     <a class="page" href=""><img src="assets/facebook.png" alt="facebook"></a>
                     <a class="page" href=""><img src="assets/tiktok.png" alt="tiktok"></a>
                     <a class="page" href=""><img src="assets/instagram.png" alt="instagram"></a>
@@ -324,6 +463,7 @@
         </div>
     </footer>
 
-    <script src="./popularMenu.js"></script>
+    <script src="JavaScript/menuData.js"></script>
+    <script src="JavaScript/drink.js"></script>
 </body>
 </html>

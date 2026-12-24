@@ -131,7 +131,7 @@
                         alt="Picture of Room">
                     <div class="status">
                         <h4>Table 02</h4>
-                        <h5>cancell</h5>
+                        <h5 class="cancel">Cancelled</h5>
                     </div>
                     <p>Firstfloor - Middle seat - 4 seats</p>
                     <button class="btn">view detail</button>
@@ -141,7 +141,7 @@
                         alt="Picture of Room">
                     <div class="status">
                         <h4>Table 03</h4>
-                        <h5>confirm</h5>
+                        <h5>confirmed</h5>
                     </div>
                     <p>Firstfloor - Middle seat - 4 seats</p>
                     <button class="btn">view detail</button>
@@ -156,33 +156,34 @@
 
     </div>
     <script>
-        const buttons = document.querySelectorAll(".filters button");
-        const cards = document.querySelectorAll(".information .box");
+    const buttons = document.querySelectorAll(".filters button");
+    const cards = document.querySelectorAll(".information .box");
 
-        buttons.forEach(button => {
-            button.addEventListener("click", () => {
+    buttons.forEach(button => {
+        button.addEventListener("click", () => {
 
-                buttons.forEach(btn => btn.classList.remove("active"));
-                button.classList.add("active");
+            buttons.forEach(btn => btn.classList.remove("active"));
+            button.classList.add("active");
 
-                const filter = button.textContent.trim().toLowerCase();
+            const filter = button.textContent.trim().toLowerCase();
 
-                cards.forEach(card => {
-                    const status = card.querySelector(".status h5")
-                        .textContent.trim().toLowerCase();
+            cards.forEach(card => {
+                const status = card.querySelector(".status h5")
+                    .textContent.trim().toLowerCase();
 
-                    if (filter === "all" ||
-                        (filter === "confirm" && status.startsWith("confirm")) ||
-                        (filter === "cancel" && status.startsWith("cancel"))) {
-
-                        card.style.display = "";
-                    } else {
-                        card.style.display = "none";
-                    }
-                });
+                if (
+                    filter === "all" ||
+                    (filter === "confirmed" && status.startsWith("confirm")) ||
+                    (filter === "cancel" && status.startsWith("cancel"))
+                ) {
+                    card.style.display = "";
+                } else {
+                    card.style.display = "none";
+                }
             });
         });
-    </script>
+    });
+</script>
 
 </body>
 

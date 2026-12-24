@@ -1,3 +1,14 @@
+/* Confirmed status */
+.information .box .status h5 {
+    background: #E4F7E8;
+    color: green;
+}
+
+/* Cancelled status */
+.information .box:has(.status h5.cancel) .status h5 {
+    background: #FCE4EC;
+    color: #A94460;
+}
 .information {
     display: flex;
     flex-wrap: wrap;
